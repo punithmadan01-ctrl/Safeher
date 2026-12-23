@@ -304,14 +304,17 @@ export function SosPage() {
       const magnitude = Math.sqrt((acc.x || 0) ** 2 + (acc.y || 0) ** 2 + (acc.z || 0) ** 2);
       if (magnitude > threshold) {
         const now = Date.now();
-        if (now - lastHit > 350 && now - lastHit < 2200) {
+        // Ignore rapid sensor ticks from the same single shake gesture
+        if (now - lastHit < 300) return;
+        if (now - lastHit <= 2500) {
           hits += 1;
-        } else if (now - lastHit >= 2200) {
+        } else {
           hits = 1;
         }
         lastHit = now;
         if (hits >= 3) {
           hits = 0;
+          lastHit = 0;
           startCountdown('shake');
         }
       }
@@ -319,6 +322,36 @@ export function SosPage() {
     window.addEventListener('devicemotion', handler);
     return () => window.removeEventListener('devicemotion', handler);
   }, [shakeActive, active, privacy?.shakeThreshold, startCountdown]);
+
+  async function toggleShakeTrigger() {
+    if (shakeActive) {
+      setShakeActive(false);
+      return;
+    }
+    if (typeof window === 'undefined' || !('DeviceMotionEvent' in window)) {
+      setError('Device motion API is not supported on this device/browser.');
+      return;
+    }
+    // iOS 13+ requires explicit permission requested from a user tap
+    const dm = DeviceMotionEvent as unknown as {
+      requestPermission?: () => Promise<'granted' | 'denied'>;
+    };
+    if (typeof dm.requestPermission === 'function') {
+      try {
+        const res = await dm.requestPermission();
+        if (res !== 'granted') {
+          setError('Motion sensor permission denied. Allow motion access in browser settings to use Shake SOS.');
+          return;
+        }
+      } catch {
+        setError('Unable to request motion sensor permission.');
+        return;
+      }
+    }
+    setError('');
+    setNotice('Shake detection armed. Shake your phone firmly 3 times to trigger SOS.');
+    setShakeActive(true);
+  }
 
   // Optional Web Speech API Voice Trigger
   function toggleVoiceTrigger() {
@@ -1213,7 +1246,7 @@ export function SosPage() {
 
               <button
                 type="button"
-                onClick={() => setShakeActive((v) => !v)}
+                onClick={toggleShakeTrigger}
                 className={`w-full px-4 py-3 rounded-lg border text-sm font-medium flex items-center justify-between cursor-pointer ${
                   shakeActive
                     ? 'bg-[#6C3CE9]/10 border-[#6C3CE9] text-[#6C3CE9]'
