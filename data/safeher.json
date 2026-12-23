@@ -183,12 +183,12 @@
       "locationUpdateIntervalSec": 15,
       "sosCountdownSec": 5,
       "shakeDetectionEnabled": true,
-      "shakeThreshold": 22,
+      "shakeThreshold": 12,
       "voiceActivationEnabled": true,
       "dataRetentionDays": 90,
       "emailAlertsEnabled": true,
       "inAppAlertsEnabled": true,
-      "updatedAt": "2026-12-22T09:03:14.072Z",
+      "updatedAt": "2026-12-23T14:29:52.157Z",
       "discreetTripleTapEnabled": true,
       "discreetCancelPin": "",
       "escalationWindowSec": 60
@@ -295,7 +295,7 @@
       "userId": "usr_f01894f2f5e6",
       "emergencyType": "Unsafe Transit / Ride",
       "activationMethod": "manual",
-      "status": "active",
+      "status": "cancelled",
       "adminReviewStatus": "unreviewed",
       "adminNotes": "",
       "latitude": 12.798241,
@@ -316,8 +316,8 @@
         }
       ],
       "startedAt": "2026-12-23T13:28:35.669Z",
-      "endedAt": null,
-      "updatedAt": "2026-12-23T13:42:06.392Z"
+      "endedAt": "2026-12-23T14:43:55.168Z",
+      "updatedAt": "2026-12-23T14:43:55.168Z"
     },
     {
       "id": "inc_d65715c67428",
@@ -864,7 +864,7 @@
       "latitude": 12.797655,
       "longitude": 77.762605,
       "accuracy": 75,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:28:35.669Z"
     },
     {
@@ -875,7 +875,7 @@
       "latitude": 12.9786,
       "longitude": 77.364,
       "accuracy": 5000,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:36:58.013Z"
     },
     {
@@ -886,7 +886,7 @@
       "latitude": 12.9786,
       "longitude": 77.364,
       "accuracy": 5000,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:37:02.050Z"
     },
     {
@@ -897,7 +897,7 @@
       "latitude": 12.9786,
       "longitude": 77.364,
       "accuracy": 5000,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:37:04.159Z"
     },
     {
@@ -908,7 +908,7 @@
       "latitude": 12.7974568,
       "longitude": 77.7621432,
       "accuracy": 98,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:37:18.926Z"
     },
     {
@@ -919,7 +919,7 @@
       "latitude": 12.798241,
       "longitude": 77.762154,
       "accuracy": 500,
-      "trackingStatus": "active",
+      "trackingStatus": "stopped",
       "createdAt": "2026-12-23T13:42:06.392Z"
     }
   ],
@@ -1023,6 +1023,34 @@
     }
   ],
   "notificationLogs": [
+    {
+      "id": "nlog_c1b40b6b98b7",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "sos_cancelled",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-23T14:43:55.168Z"
+    },
+    {
+      "id": "nlog_0d37d036fac5",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "recipientName": "MY GURL",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_cancelled",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-23T14:43:55.168Z"
+    },
     {
       "id": "nlog_81aa25711f1f",
       "userId": "usr_f01894f2f5e6",
@@ -1333,6 +1361,16 @@
     }
   ],
   "userNotifications": [
+    {
+      "id": "unot_b3e8e4329b49",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Emergency SH-20261223-E727EB cancelled",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_b96205dade16",
+      "isRead": false,
+      "createdAt": "2026-12-23T14:43:55.169Z"
+    },
     {
       "id": "unot_e6f959d34516",
       "userId": "usr_f01894f2f5e6",
