@@ -1,0 +1,1779 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_safeher",
+      "fullName": "SafeHer Administrator",
+      "email": "admin@safeher.local",
+      "phone": "+919800000001",
+      "role": "admin",
+      "passwordHash": "scrypt$3869f9a2bb52f920b92b6482905d495f$63f0e118b9b3d1c43209c8415bd2e5af819cb9c6072dcd6b2e5e5d8ea984d52a3b96d612cd848f94ae8a8f8eae669d4608b8b18a97fb928c02e7867b6239cbef",
+      "isActive": true,
+      "isSuspended": false,
+      "suspensionReason": null,
+      "createdAt": "2026-10-23T06:44:41.618Z",
+      "updatedAt": "2026-12-20T06:44:41.618Z"
+    },
+    {
+      "id": "usr_demo_ananya",
+      "fullName": "Ananya Rao",
+      "email": "ananya@safeher.local",
+      "phone": "+919845012345",
+      "role": "user",
+      "passwordHash": "scrypt$5ec563ce9943af3c816881779e3e04a5$f10fe8c6ba71949f6bb5307a07383f0b8f798a12b92e9337e8538276b84f4eb4422aea8141c6e9f92c62f8527de0fc1acf609e8c2cd806e85ca53f3498d262c5",
+      "isActive": true,
+      "isSuspended": false,
+      "suspensionReason": null,
+      "createdAt": "2026-11-17T06:44:41.618Z",
+      "updatedAt": "2026-12-21T06:44:41.618Z"
+    },
+    {
+      "id": "usr_demo_kavya",
+      "fullName": "Kavya Nair",
+      "email": "kavya@safeher.local",
+      "phone": "+919845067890",
+      "role": "user",
+      "passwordHash": "scrypt$c357cdbb8f411bb6029e2aa3a3255769$e701acce4cceca894418ed5b4642414e2f624e790cef9620540885c54f28b72514dd0495193c9e0bf75cb0527b26829c8dfe4934141e3bad957cdeff7e030225",
+      "isActive": true,
+      "isSuspended": false,
+      "suspensionReason": null,
+      "createdAt": "2026-12-01T06:44:41.618Z",
+      "updatedAt": "2026-12-18T06:44:41.618Z"
+    },
+    {
+      "id": "usr_f01894f2f5e6",
+      "fullName": "mrs",
+      "email": "antigravityy199@gmail.com",
+      "phone": "9964098352",
+      "role": "user",
+      "passwordHash": "scrypt$59d33e0a004dda8209b549fe47f89fb6$6bf2b3410baee7328af6e6588678d3366ead4ab6a9d8724b668316ecda0b6d145a52c1e6a52c7413cdd234c99c12f491af11f421a3f05107f7338ccf88384ef9",
+      "isActive": true,
+      "isSuspended": false,
+      "suspensionReason": null,
+      "createdAt": "2026-12-22T06:50:29.268Z",
+      "updatedAt": "2026-12-22T06:50:29.268Z"
+    },
+    {
+      "id": "usr_94aabe711905",
+      "fullName": "Test User",
+      "email": "e2e_1797928158508@safeher.test",
+      "phone": "+919876543210",
+      "role": "user",
+      "passwordHash": "scrypt$eafe3533c3132bcc6adadfcdcf2b00ed$b84177899a7f547190b619fafeb497b08a9cd6851762ed11aecc0f81a80b140cd1ccc03a229fe7bae2e49f20455b9b1002f5386b6f5c8133b6bd265cdbcd61ca",
+      "isActive": true,
+      "isSuspended": false,
+      "suspensionReason": null,
+      "createdAt": "2026-12-22T08:29:18.536Z",
+      "updatedAt": "2026-12-22T08:29:18.536Z"
+    }
+  ],
+  "userProfiles": [
+    {
+      "userId": "usr_admin_safeher",
+      "dateOfBirth": "",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "SafeHer Operations Desk",
+      "bloodGroup": "",
+      "medicalNote": "",
+      "photoDataUrl": null,
+      "emergencyContactConsent": true,
+      "termsAccepted": true,
+      "updatedAt": "2026-10-23T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_demo_ananya",
+      "dateOfBirth": "2003-04-18",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Jayanagar 4th Block",
+      "bloodGroup": "O+",
+      "medicalNote": "No known allergies.",
+      "photoDataUrl": null,
+      "emergencyContactConsent": true,
+      "termsAccepted": true,
+      "updatedAt": "2026-12-12T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_demo_kavya",
+      "dateOfBirth": "2002-09-12",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Indiranagar",
+      "bloodGroup": "B+",
+      "medicalNote": "",
+      "photoDataUrl": null,
+      "emergencyContactConsent": true,
+      "termsAccepted": true,
+      "updatedAt": "2026-12-01T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_f01894f2f5e6",
+      "dateOfBirth": "2006-04-13",
+      "city": "banglore",
+      "state": "karnatake",
+      "address": "",
+      "bloodGroup": "",
+      "medicalNote": "",
+      "photoDataUrl": null,
+      "emergencyContactConsent": true,
+      "termsAccepted": true,
+      "updatedAt": "2026-12-22T06:50:29.268Z"
+    },
+    {
+      "userId": "usr_94aabe711905",
+      "dateOfBirth": "",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "",
+      "bloodGroup": "",
+      "medicalNote": "",
+      "photoDataUrl": null,
+      "emergencyContactConsent": true,
+      "termsAccepted": true,
+      "updatedAt": "2026-12-22T08:29:18.536Z"
+    }
+  ],
+  "userPrivacySettings": [
+    {
+      "userId": "usr_admin_safeher",
+      "shareLiveLocationOnSos": true,
+      "allowGuardianHistoryAccess": false,
+      "locationUpdateIntervalSec": 15,
+      "sosCountdownSec": 5,
+      "shakeDetectionEnabled": false,
+      "shakeThreshold": 22,
+      "voiceActivationEnabled": false,
+      "dataRetentionDays": 90,
+      "emailAlertsEnabled": true,
+      "inAppAlertsEnabled": true,
+      "updatedAt": "2026-10-23T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_demo_ananya",
+      "shareLiveLocationOnSos": true,
+      "allowGuardianHistoryAccess": false,
+      "locationUpdateIntervalSec": 15,
+      "sosCountdownSec": 5,
+      "shakeDetectionEnabled": false,
+      "shakeThreshold": 22,
+      "voiceActivationEnabled": false,
+      "dataRetentionDays": 90,
+      "emailAlertsEnabled": true,
+      "inAppAlertsEnabled": true,
+      "updatedAt": "2026-12-12T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_demo_kavya",
+      "shareLiveLocationOnSos": true,
+      "allowGuardianHistoryAccess": false,
+      "locationUpdateIntervalSec": 15,
+      "sosCountdownSec": 5,
+      "shakeDetectionEnabled": false,
+      "shakeThreshold": 22,
+      "voiceActivationEnabled": false,
+      "dataRetentionDays": 90,
+      "emailAlertsEnabled": true,
+      "inAppAlertsEnabled": true,
+      "updatedAt": "2026-12-01T06:44:41.618Z"
+    },
+    {
+      "userId": "usr_f01894f2f5e6",
+      "shareLiveLocationOnSos": true,
+      "allowGuardianHistoryAccess": false,
+      "locationUpdateIntervalSec": 15,
+      "sosCountdownSec": 5,
+      "shakeDetectionEnabled": true,
+      "shakeThreshold": 22,
+      "voiceActivationEnabled": true,
+      "dataRetentionDays": 90,
+      "emailAlertsEnabled": true,
+      "inAppAlertsEnabled": true,
+      "updatedAt": "2026-12-22T09:03:14.072Z",
+      "discreetTripleTapEnabled": true,
+      "discreetCancelPin": "",
+      "escalationWindowSec": 60
+    },
+    {
+      "userId": "usr_94aabe711905",
+      "shareLiveLocationOnSos": true,
+      "allowGuardianHistoryAccess": false,
+      "locationUpdateIntervalSec": 15,
+      "sosCountdownSec": 5,
+      "shakeDetectionEnabled": false,
+      "shakeThreshold": 22,
+      "voiceActivationEnabled": false,
+      "dataRetentionDays": 90,
+      "emailAlertsEnabled": true,
+      "inAppAlertsEnabled": true,
+      "updatedAt": "2026-12-22T08:29:18.536Z"
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "cnt_demo_mother",
+      "userId": "usr_demo_ananya",
+      "name": "Meera Rao",
+      "phone": "+919845111222",
+      "email": "meera.rao@example.com",
+      "relationship": "Mother",
+      "priority": 1,
+      "isPrimary": true,
+      "verificationStatus": "verified",
+      "createdAt": "2026-11-18T06:44:41.618Z",
+      "updatedAt": "2026-11-18T06:44:41.618Z"
+    },
+    {
+      "id": "cnt_demo_sister",
+      "userId": "usr_demo_ananya",
+      "name": "Divya Rao",
+      "phone": "+919845333444",
+      "email": "divya.rao@example.com",
+      "relationship": "Sister",
+      "priority": 2,
+      "isPrimary": false,
+      "verificationStatus": "verified",
+      "createdAt": "2026-11-22T06:44:41.618Z",
+      "updatedAt": "2026-11-22T06:44:41.618Z"
+    },
+    {
+      "id": "cnt_demo_friend",
+      "userId": "usr_demo_ananya",
+      "name": "Riya Menon",
+      "phone": "+919845555666",
+      "email": "riya.m@example.com",
+      "relationship": "Friend",
+      "priority": 3,
+      "isPrimary": false,
+      "verificationStatus": "pending",
+      "createdAt": "2026-12-10T06:44:41.618Z",
+      "updatedAt": "2026-12-10T06:44:41.618Z"
+    },
+    {
+      "id": "cnt_74a326f3d361",
+      "userId": "usr_f01894f2f5e6",
+      "name": "MY GURL",
+      "phone": "9739957545",
+      "email": "",
+      "relationship": "Spouse / Partner",
+      "priority": 1,
+      "isPrimary": true,
+      "verificationStatus": "pending",
+      "createdAt": "2026-12-22T06:56:52.475Z",
+      "updatedAt": "2026-12-23T13:33:13.373Z"
+    },
+    {
+      "id": "cnt_7d993179723b",
+      "userId": "usr_f01894f2f5e6",
+      "name": "punith",
+      "phone": "8904361847",
+      "email": "",
+      "relationship": "Friend",
+      "priority": 2,
+      "isPrimary": false,
+      "verificationStatus": "pending",
+      "createdAt": "2026-12-22T08:05:30.219Z",
+      "updatedAt": "2026-12-22T08:05:30.219Z"
+    },
+    {
+      "id": "cnt_fccf7c6b51cd",
+      "userId": "usr_94aabe711905",
+      "name": "Mom Test",
+      "phone": "9876543211",
+      "email": "",
+      "relationship": "Mother",
+      "priority": 1,
+      "isPrimary": true,
+      "verificationStatus": "pending",
+      "createdAt": "2026-12-22T08:29:18.588Z",
+      "updatedAt": "2026-12-22T08:29:18.588Z"
+    }
+  ],
+  "emergencyIncidents": [
+    {
+      "id": "inc_b96205dade16",
+      "incidentCode": "SH-20261223-E727EB",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyType": "Unsafe Transit / Ride",
+      "activationMethod": "manual",
+      "status": "active",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.798241,
+      "longitude": 77.762154,
+      "accuracy": 500,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.798241&mlon=77.762154#map=16/12.798241/77.762154",
+      "shareToken": "cf7c5981bc03e07de830d5eaa12e830149d1dc7f",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: mrs\nLocation: 12.79824, 77.76215\nMap: https://www.openstreetmap.org/?mlat=12.798241&mlon=77.762154#map=16/12.798241/77.762154\nTime: 23/12/2026, 6:58:35 pm\nIncident ID: SH-20261223-E727EB\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 1,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-23T13:28:35.669Z"
+        }
+      ],
+      "startedAt": "2026-12-23T13:28:35.669Z",
+      "endedAt": null,
+      "updatedAt": "2026-12-23T13:42:06.392Z"
+    },
+    {
+      "id": "inc_d65715c67428",
+      "incidentCode": "SH-20261222-B167FC",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyType": "Emergency SOS Alert",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.7975083,
+      "longitude": 77.7626183,
+      "accuracy": 96,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.797508&mlon=77.762618#map=16/12.797508/77.762618",
+      "shareToken": "39e37c61d012bea8841c496e2228b4bf7d2155ca",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: mrs\nLocation: 12.79751, 77.76262\nMap: https://www.openstreetmap.org/?mlat=12.797508&mlon=77.762618#map=16/12.797508/77.762618\nTime: 22/12/2026, 3:35:05 pm\nIncident ID: SH-20261222-B167FC\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 1,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-22T10:05:05.270Z"
+        }
+      ],
+      "startedAt": "2026-12-22T10:05:05.270Z",
+      "endedAt": "2026-12-23T13:28:15.696Z",
+      "updatedAt": "2026-12-23T13:28:15.696Z"
+    },
+    {
+      "id": "inc_699ce9673c58",
+      "incidentCode": "SH-20261222-E991FC",
+      "userId": "usr_94aabe711905",
+      "emergencyType": "Emergency SOS Alert",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "accuracy": 15,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.971600&mlon=77.594600#map=16/12.971600/77.594600",
+      "shareToken": "2d37575d6684bc325a0f5423edfb228dc1f213aa",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: Test User\nLocation: 12.97160, 77.59460\nMap: https://www.openstreetmap.org/?mlat=12.971600&mlon=77.594600#map=16/12.971600/77.594600\nTime: 22/12/2026, 1:59:18 pm\nIncident ID: SH-20261222-E991FC\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 1,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [
+            "Mom Test"
+          ],
+          "triggeredAt": "2026-12-22T08:29:18.602Z"
+        }
+      ],
+      "startedAt": "2026-12-22T08:29:18.602Z",
+      "endedAt": "2026-12-22T08:29:18.679Z",
+      "updatedAt": "2026-12-22T08:29:18.679Z"
+    },
+    {
+      "id": "inc_23e2095b6dbe",
+      "incidentCode": "SH-20261222-959747",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyType": "Being Followed / Stalking",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000",
+      "shareToken": "3fe816c15fb780e807bcdb9ba4ae57047077cbb8",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: mrs\nLocation: 12.97860, 77.36400\nMap: https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000\nTime: 22/12/2026, 1:16:41 pm\nIncident ID: SH-20261222-959747\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 3,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-22T07:46:41.844Z"
+        },
+        {
+          "tier": 2,
+          "label": "Tier 2 — Secondary Contact Escalation",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-22T07:49:18.550Z"
+        },
+        {
+          "tier": 3,
+          "label": "Tier 3 — All Trusted Contacts & 112 Reminder",
+          "recipients": [
+            "punith"
+          ],
+          "triggeredAt": "2026-12-22T08:31:47.472Z"
+        }
+      ],
+      "startedAt": "2026-12-22T07:46:41.844Z",
+      "endedAt": "2026-12-22T09:11:19.785Z",
+      "updatedAt": "2026-12-22T09:11:19.785Z"
+    },
+    {
+      "id": "inc_95ece2a3720d",
+      "incidentCode": "SH-20261222-DAE663",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyType": "Emergency SOS Alert",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000",
+      "shareToken": "7cfc44efc6db2bd4aa8547022159b566424d4275",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: mrs\nLocation: 12.97860, 77.36400\nMap: https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000\nTime: 22/12/2026, 12:57:43 pm\nIncident ID: SH-20261222-DAE663\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 1,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-22T07:27:43.779Z"
+        }
+      ],
+      "startedAt": "2026-12-22T07:27:43.779Z",
+      "endedAt": "2026-12-22T07:27:49.955Z",
+      "updatedAt": "2026-12-22T07:27:49.955Z"
+    },
+    {
+      "id": "inc_d65e3703288a",
+      "incidentCode": "SH-20261222-134DA8",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyType": "Being Followed / Stalking",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "unreviewed",
+      "adminNotes": "",
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000",
+      "shareToken": "6a1057198f23e59969dc56e5765e71ef5c5c3e09",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: mrs\nLocation: 12.97860, 77.36400\nMap: https://www.openstreetmap.org/?mlat=12.978600&mlon=77.364000#map=16/12.978600/77.364000\nTime: 22/12/2026, 12:20:50 pm\nIncident ID: SH-20261222-134DA8\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "escalationTier": 3,
+      "escalationHistory": [
+        {
+          "tier": 1,
+          "label": "Tier 1 — Primary Emergency Contact",
+          "recipients": [],
+          "triggeredAt": "2026-12-22T06:50:50.095Z"
+        },
+        {
+          "tier": 2,
+          "label": "Tier 2 — Secondary Contact Escalation",
+          "recipients": [],
+          "triggeredAt": "2026-12-22T06:52:56.535Z"
+        },
+        {
+          "tier": 3,
+          "label": "Tier 3 — All Trusted Contacts & 112 Reminder",
+          "recipients": [
+            "home"
+          ],
+          "triggeredAt": "2026-12-22T06:58:51.558Z"
+        }
+      ],
+      "startedAt": "2026-12-22T06:50:50.095Z",
+      "endedAt": "2026-12-22T07:27:29.726Z",
+      "updatedAt": "2026-12-22T07:27:29.726Z"
+    },
+    {
+      "id": "inc_demo_resolved_1",
+      "incidentCode": "SH-DEMO-1001",
+      "userId": "usr_demo_ananya",
+      "emergencyType": "Manual SOS Alert",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "closed",
+      "adminNotes": "Drill alert reviewed and marked closed.",
+      "latitude": 12.9298,
+      "longitude": 77.5831,
+      "accuracy": 24,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.9298&mlon=77.5831#map=16/12.9298/77.5831",
+      "shareToken": "a7b2d7c9c07b0b180c85f7005c8510c168c2dd53",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: Ananya Rao\nLocation: 12.92980, 77.58310\nMap: https://www.openstreetmap.org/?mlat=12.9298&mlon=77.5831#map=16/12.9298/77.5831\nIncident ID: SH-DEMO-1001\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "startedAt": "2026-12-04T05:59:41.618Z",
+      "endedAt": "2026-12-04T06:19:41.618Z",
+      "updatedAt": "2026-12-04T06:19:41.618Z"
+    },
+    {
+      "id": "inc_demo_resolved_2",
+      "incidentCode": "SH-DEMO-1002",
+      "userId": "usr_demo_kavya",
+      "emergencyType": "Uncomfortable Situation",
+      "activationMethod": "manual",
+      "status": "resolved",
+      "adminReviewStatus": "reviewing",
+      "adminNotes": "User marked safe after reaching metro station.",
+      "latitude": 12.9784,
+      "longitude": 77.6408,
+      "accuracy": 38,
+      "mapUrl": "https://www.openstreetmap.org/?mlat=12.9784&mlon=77.6408#map=16/12.9784/77.6408",
+      "shareToken": "7b91926ee74c7971483a4d6a817bbce6d47a4c42",
+      "messageText": "EMERGENCY ALERT!\n\nI may be in danger and need assistance.\n\nName: Kavya Nair\nLocation: 12.97840, 77.64080\nMap: https://www.openstreetmap.org/?mlat=12.9784&mlon=77.6408#map=16/12.9784/77.6408\nIncident ID: SH-DEMO-1002\n\nPlease try to contact me and provide assistance.\n\nThis is an automated emergency notification from SafeHer.",
+      "startedAt": "2026-12-16T06:14:41.618Z",
+      "endedAt": "2026-12-16T06:32:41.618Z",
+      "updatedAt": "2026-12-16T06:32:41.618Z"
+    }
+  ],
+  "locationLogs": [
+    {
+      "id": "loc_demo_1",
+      "userId": "usr_demo_ananya",
+      "emergencyId": "inc_demo_resolved_1",
+      "journeyId": null,
+      "latitude": 12.9298,
+      "longitude": 77.5831,
+      "accuracy": 24,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-04T05:59:41.618Z"
+    },
+    {
+      "id": "loc_demo_2",
+      "userId": "usr_demo_kavya",
+      "emergencyId": "inc_demo_resolved_2",
+      "journeyId": null,
+      "latitude": 12.9784,
+      "longitude": 77.6408,
+      "accuracy": 38,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-16T06:14:41.618Z"
+    },
+    {
+      "id": "loc_12b0351fd1f0",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T06:50:53.238Z"
+    },
+    {
+      "id": "loc_3e8df400ef8b",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T06:51:10.632Z"
+    },
+    {
+      "id": "loc_e881def6f94b",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T06:53:02.701Z"
+    },
+    {
+      "id": "loc_43ef9158cf51",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T06:55:00.238Z"
+    },
+    {
+      "id": "loc_20a540863490",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T06:57:46.120Z"
+    },
+    {
+      "id": "loc_97fa3c5acfae",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T06:58:15.610Z"
+    },
+    {
+      "id": "loc_096c8bf9e042",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:07:18.496Z"
+    },
+    {
+      "id": "loc_c84b5d2e260c",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T07:10:15.216Z"
+    },
+    {
+      "id": "loc_33e7b21df3cc",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:14:42.028Z"
+    },
+    {
+      "id": "loc_5cc5322b4bfb",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_95ece2a3720d",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:27:46.959Z"
+    },
+    {
+      "id": "loc_c20d95d41660",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T07:28:37.934Z"
+    },
+    {
+      "id": "loc_bcc553403893",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:46:41.844Z"
+    },
+    {
+      "id": "loc_d89e01b571d7",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:47:01.363Z"
+    },
+    {
+      "id": "loc_7135804cc458",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T07:47:04.544Z"
+    },
+    {
+      "id": "loc_31b8d95f48f3",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:49:33.250Z"
+    },
+    {
+      "id": "loc_12e89311e274",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T07:49:35.560Z"
+    },
+    {
+      "id": "loc_8bb9913ab98b",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T08:00:13.308Z"
+    },
+    {
+      "id": "loc_2f3d5ca38f89",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T08:04:13.090Z"
+    },
+    {
+      "id": "loc_10793024a93a",
+      "userId": "usr_94aabe711905",
+      "emergencyId": "inc_699ce9673c58",
+      "journeyId": null,
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "accuracy": 15,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T08:29:18.602Z"
+    },
+    {
+      "id": "loc_acbc63d30b21",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-22T08:55:53.651Z"
+    },
+    {
+      "id": "loc_04891feaad15",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T09:30:21.879Z"
+    },
+    {
+      "id": "loc_a6c6b966efb2",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T09:55:24.077Z"
+    },
+    {
+      "id": "loc_d1dc9972e224",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T10:04:46.384Z"
+    },
+    {
+      "id": "loc_11a102e3a08f",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-22T10:04:47.482Z"
+    },
+    {
+      "id": "loc_8be6f8daeb4b",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.7982385,
+      "longitude": 77.762161,
+      "accuracy": 500,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:00:00.862Z"
+    },
+    {
+      "id": "loc_be525fc99717",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65715c67428",
+      "journeyId": null,
+      "latitude": 12.7975083,
+      "longitude": 77.7626183,
+      "accuracy": 96,
+      "trackingStatus": "stopped",
+      "createdAt": "2026-12-23T13:26:58.080Z"
+    },
+    {
+      "id": "loc_3e1538e3dd30",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "latitude": 12.797745,
+      "longitude": 77.76256,
+      "accuracy": 81,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:27:12.929Z"
+    },
+    {
+      "id": "loc_60e26f598853",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.797655,
+      "longitude": 77.762605,
+      "accuracy": 75,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:28:35.669Z"
+    },
+    {
+      "id": "loc_e895b954bd2b",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:36:58.013Z"
+    },
+    {
+      "id": "loc_4ef8843417ad",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:37:02.050Z"
+    },
+    {
+      "id": "loc_e2928b2883ee",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.9786,
+      "longitude": 77.364,
+      "accuracy": 5000,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:37:04.159Z"
+    },
+    {
+      "id": "loc_2d46b3e1114f",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.7974568,
+      "longitude": 77.7621432,
+      "accuracy": 98,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:37:18.926Z"
+    },
+    {
+      "id": "loc_82323809d8d1",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "latitude": 12.798241,
+      "longitude": 77.762154,
+      "accuracy": 500,
+      "trackingStatus": "active",
+      "createdAt": "2026-12-23T13:42:06.392Z"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "jrn_demo_1",
+      "userId": "usr_demo_ananya",
+      "origin": "Christ University Campus",
+      "destination": "Jayanagar 4th Block",
+      "journeyDate": "2026-12-19",
+      "expectedDeparture": "18:30",
+      "expectedArrival": "19:15",
+      "gracePeriodMin": 15,
+      "description": "Evening return commute by metro and short walk.",
+      "status": "completed",
+      "startedAt": "2026-12-19T03:44:41.618Z",
+      "checkedInAt": "2026-12-19T04:26:41.618Z",
+      "escalatedAt": null,
+      "createdAt": "2026-12-19T03:24:41.618Z",
+      "updatedAt": "2026-12-19T04:26:41.618Z"
+    }
+  ],
+  "journeyContacts": [
+    {
+      "id": "jc_demo_1",
+      "journeyId": "jrn_demo_1",
+      "contactId": "cnt_demo_mother"
+    },
+    {
+      "id": "jc_demo_2",
+      "journeyId": "jrn_demo_1",
+      "contactId": "cnt_demo_sister"
+    }
+  ],
+  "safetyReports": [
+    {
+      "id": "rep_demo_1",
+      "userId": "usr_demo_kavya",
+      "category": "Poor lighting",
+      "areaName": "KR Puram Metro Underpass Footpath",
+      "city": "Bengaluru",
+      "description": "Four consecutive streetlamps near the east pedestrian ramp are non-functional after 7 PM, making visibility very low.",
+      "incidentDate": "2026-12-08",
+      "latitude": 13.0012,
+      "longitude": 77.6754,
+      "approximateLat": 13,
+      "approximateLng": 77.676,
+      "evidenceFileName": null,
+      "evidenceMime": null,
+      "evidenceBase64": null,
+      "consentConfirmed": true,
+      "status": "verified",
+      "moderatorNotes": "Approved for community map with approximate coordinates. No personal data exposed.",
+      "duplicateOfId": null,
+      "createdAt": "2026-12-08T06:44:41.618Z",
+      "updatedAt": "2026-12-09T06:44:41.618Z"
+    },
+    {
+      "id": "rep_demo_2",
+      "userId": "usr_demo_ananya",
+      "category": "Unsafe public transport area",
+      "areaName": "Indiranagar 100ft Rd Late Bus Stop",
+      "city": "Bengaluru",
+      "description": "Bus shelter has no lighting and limited evening crowd after 9:30 PM; recommend waiting near the adjacent staffed shop.",
+      "incidentDate": "2026-12-13",
+      "latitude": 12.9719,
+      "longitude": 77.6412,
+      "approximateLat": 12.972,
+      "approximateLng": 77.64,
+      "evidenceFileName": null,
+      "evidenceMime": null,
+      "evidenceBase64": null,
+      "consentConfirmed": true,
+      "status": "verified",
+      "moderatorNotes": "Verified general location concern for commuter awareness.",
+      "duplicateOfId": null,
+      "createdAt": "2026-12-13T06:44:41.618Z",
+      "updatedAt": "2026-12-14T06:44:41.618Z"
+    },
+    {
+      "id": "rep_demo_3",
+      "userId": "usr_demo_kavya",
+      "category": "Isolated location",
+      "areaName": "Outer Ring Service Lane Behind Tech Park",
+      "city": "Bengaluru",
+      "description": "Long unstaffed stretch with construction barricades; prefer the main illuminated avenue after dusk.",
+      "incidentDate": "2026-12-18",
+      "latitude": 12.9352,
+      "longitude": 77.6901,
+      "approximateLat": 12.936,
+      "approximateLng": 77.692,
+      "evidenceFileName": null,
+      "evidenceMime": null,
+      "evidenceBase64": null,
+      "consentConfirmed": true,
+      "status": "under_review",
+      "moderatorNotes": "Pending review before publishing on community map.",
+      "duplicateOfId": null,
+      "createdAt": "2026-12-18T06:44:41.618Z",
+      "updatedAt": "2026-12-18T06:44:41.618Z"
+    }
+  ],
+  "notificationLogs": [
+    {
+      "id": "nlog_81aa25711f1f",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_b96205dade16",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_1",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-23T13:28:35.669Z"
+    },
+    {
+      "id": "nlog_7f502d718a40",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65715c67428",
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "sos_resolved",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-23T13:28:15.696Z"
+    },
+    {
+      "id": "nlog_e9fe30870efb",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65715c67428",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_resolved",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-23T13:28:15.696Z"
+    },
+    {
+      "id": "nlog_0ab9c4c6afee",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65715c67428",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_1",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T10:05:05.270Z"
+    },
+    {
+      "id": "nlog_67c74ae0eba3",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "test_notification",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T09:31:53.113Z"
+    },
+    {
+      "id": "nlog_d1df4ade78e0",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "sos_resolved",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T09:11:19.785Z"
+    },
+    {
+      "id": "nlog_9d9d26682c70",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_resolved",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T09:11:19.785Z"
+    },
+    {
+      "id": "nlog_2640fc6c66d8",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_3",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T08:31:47.472Z"
+    },
+    {
+      "id": "nlog_631e3da1de7a",
+      "userId": "usr_94aabe711905",
+      "emergencyId": "inc_699ce9673c58",
+      "journeyId": null,
+      "recipientName": "Mom Test",
+      "recipientTarget": "9876543211",
+      "channel": "sms",
+      "messageType": "sos_resolved",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured. Resolution was saved in the app log only.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T08:29:18.679Z"
+    },
+    {
+      "id": "nlog_dfd47f05aa9c",
+      "userId": "usr_94aabe711905",
+      "emergencyId": "inc_699ce9673c58",
+      "journeyId": null,
+      "recipientName": "Mom Test",
+      "recipientTarget": "9876543211",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_1",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env).",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T08:29:18.602Z"
+    },
+    {
+      "id": "nlog_00b3cbf4a902",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "recipientName": "punith",
+      "recipientTarget": "8904361847",
+      "channel": "sms",
+      "messageType": "test_notification",
+      "status": "not_configured",
+      "providerResponse": "SMS Provider Not Configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T08:05:33.183Z"
+    },
+    {
+      "id": "nlog_1e57ac06819d",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_2",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 6,
+      "createdAt": "2026-12-22T08:00:33.384Z"
+    },
+    {
+      "id": "nlog_0f8b1c987bc7",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_23e2095b6dbe",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_1",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T07:46:41.844Z"
+    },
+    {
+      "id": "nlog_3e3d90b767c0",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_95ece2a3720d",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "in_app",
+      "messageType": "sos_resolved",
+      "status": "sent",
+      "providerResponse": "User marked herself safe. Resolution notice recorded.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T07:27:49.955Z"
+    },
+    {
+      "id": "nlog_9bd35a5ba4d8",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_95ece2a3720d",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_1",
+      "status": "failed",
+      "providerResponse": "Automatic SMS is not configured (set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, and TWILIO_FROM_NUMBER in .env). Use the Call or SMS App button above to message your contact directly.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T07:27:43.779Z"
+    },
+    {
+      "id": "nlog_946c03c62efb",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "in_app",
+      "messageType": "sos_resolved",
+      "status": "sent",
+      "providerResponse": "User marked herself safe. Resolution notice recorded.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T07:27:29.726Z"
+    },
+    {
+      "id": "nlog_6771c4314639",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "test_notification",
+      "status": "failed",
+      "providerResponse": "SMS provider not configured. Use sms: link fallback on your device.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T06:59:02.910Z"
+    },
+    {
+      "id": "nlog_6caea68b4957",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": "inc_d65e3703288a",
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "sos_escalation_tier_3",
+      "status": "failed",
+      "providerResponse": "SMS gateway unconfigured. Use manual SMS fallback button.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T06:58:51.558Z"
+    },
+    {
+      "id": "nlog_8f9e6969a9b8",
+      "userId": "usr_f01894f2f5e6",
+      "emergencyId": null,
+      "journeyId": null,
+      "recipientName": "home",
+      "recipientTarget": "9739957545",
+      "channel": "sms",
+      "messageType": "test_notification",
+      "status": "failed",
+      "providerResponse": "SMS provider not configured. Use sms: link fallback on your device.",
+      "retryCount": 0,
+      "createdAt": "2026-12-22T06:56:55.311Z"
+    },
+    {
+      "id": "nlog_demo_1",
+      "userId": "usr_demo_ananya",
+      "emergencyId": "inc_demo_resolved_1",
+      "journeyId": null,
+      "recipientName": "Meera Rao",
+      "recipientTarget": "meera.rao@example.com",
+      "channel": "email",
+      "messageType": "sos_activation",
+      "status": "logged_demo",
+      "providerResponse": "Demo email backend logged payload (SMTP not configured).",
+      "retryCount": 0,
+      "createdAt": "2026-12-04T05:59:41.618Z"
+    },
+    {
+      "id": "nlog_demo_2",
+      "userId": "usr_demo_ananya",
+      "emergencyId": "inc_demo_resolved_1",
+      "journeyId": null,
+      "recipientName": "Meera Rao",
+      "recipientTarget": "+919845111222",
+      "channel": "sms",
+      "messageType": "sos_activation",
+      "status": "failed",
+      "providerResponse": "SMS gateway not configured. Use sms: URI fallback on device.",
+      "retryCount": 0,
+      "createdAt": "2026-12-04T05:59:41.618Z"
+    },
+    {
+      "id": "nlog_demo_3",
+      "userId": "usr_demo_ananya",
+      "emergencyId": "inc_demo_resolved_1",
+      "journeyId": null,
+      "recipientName": "Divya Rao",
+      "recipientTarget": "divya.rao@example.com",
+      "channel": "email",
+      "messageType": "sos_resolved",
+      "status": "confirmed",
+      "providerResponse": "Guardian confirmed receipt via secure link.",
+      "retryCount": 0,
+      "createdAt": "2026-12-04T06:19:41.618Z"
+    }
+  ],
+  "userNotifications": [
+    {
+      "id": "unot_e6f959d34516",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Activated (Tier 1): SH-20261223-E727EB",
+      "body": "Primary contact home notified first. Escalate to Tier 2/3 if unacknowledged.",
+      "type": "sos",
+      "relatedId": "inc_b96205dade16",
+      "isRead": false,
+      "createdAt": "2026-12-23T13:28:35.670Z"
+    },
+    {
+      "id": "unot_e78fd97f197a",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Emergency SH-20261222-B167FC resolved",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_d65715c67428",
+      "isRead": false,
+      "createdAt": "2026-12-23T13:28:15.696Z"
+    },
+    {
+      "id": "unot_6a4010fb822a",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Activated (Tier 1): SH-20261222-B167FC",
+      "body": "Primary contact home notified first. Escalate to Tier 2/3 if unacknowledged.",
+      "type": "sos",
+      "relatedId": "inc_d65715c67428",
+      "isRead": false,
+      "createdAt": "2026-12-22T10:05:05.271Z"
+    },
+    {
+      "id": "unot_d068efa1ab46",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Emergency SH-20261222-959747 resolved",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_23e2095b6dbe",
+      "isRead": false,
+      "createdAt": "2026-12-22T09:11:19.785Z"
+    },
+    {
+      "id": "unot_0d94650f4d08",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Escalated to Tier 3: SH-20261222-959747",
+      "body": "Escalated alert logged for: punith.",
+      "type": "sos",
+      "relatedId": "inc_23e2095b6dbe",
+      "isRead": false,
+      "createdAt": "2026-12-22T08:31:47.473Z"
+    },
+    {
+      "id": "unot_e3b1fcf498cc",
+      "userId": "usr_94aabe711905",
+      "title": "Emergency SH-20261222-E991FC resolved",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_699ce9673c58",
+      "isRead": false,
+      "createdAt": "2026-12-22T08:29:18.679Z"
+    },
+    {
+      "id": "unot_3bf2401eca67",
+      "userId": "usr_94aabe711905",
+      "title": "SOS Activated (Tier 1): SH-20261222-E991FC",
+      "body": "Primary contact Mom Test notified first. Escalate to Tier 2/3 if unacknowledged.",
+      "type": "sos",
+      "relatedId": "inc_699ce9673c58",
+      "isRead": false,
+      "createdAt": "2026-12-22T08:29:18.615Z"
+    },
+    {
+      "id": "unot_bc367648c1d7",
+      "userId": "usr_94aabe711905",
+      "title": "Added emergency contact: Mom Test",
+      "body": "Verify the contact or send a test alert to confirm your emergency list.",
+      "type": "contact",
+      "relatedId": "cnt_fccf7c6b51cd",
+      "isRead": false,
+      "createdAt": "2026-12-22T08:29:18.588Z"
+    },
+    {
+      "id": "unot_2e2262c8cdd3",
+      "userId": "usr_94aabe711905",
+      "title": "Welcome to SafeHer",
+      "body": "Add at least one trusted emergency contact and verify browser GPS permission before relying on SOS.",
+      "type": "system",
+      "relatedId": null,
+      "isRead": false,
+      "createdAt": "2026-12-22T08:29:18.568Z"
+    },
+    {
+      "id": "unot_5841feef6e78",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Added emergency contact: punith",
+      "body": "Verify the contact or send a test alert to confirm your emergency list.",
+      "type": "contact",
+      "relatedId": "cnt_7d993179723b",
+      "isRead": false,
+      "createdAt": "2026-12-22T08:05:30.219Z"
+    },
+    {
+      "id": "unot_51710d5c8fb3",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Escalated to Tier 2: SH-20261222-959747",
+      "body": "Escalated alert logged for: home.",
+      "type": "sos",
+      "relatedId": "inc_23e2095b6dbe",
+      "isRead": false,
+      "createdAt": "2026-12-22T07:49:18.551Z"
+    },
+    {
+      "id": "unot_1bd9236f2c4b",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Activated (Tier 1): SH-20261222-959747",
+      "body": "Primary contact home notified first. Escalate to Tier 2/3 if unacknowledged.",
+      "type": "sos",
+      "relatedId": "inc_23e2095b6dbe",
+      "isRead": false,
+      "createdAt": "2026-12-22T07:46:41.856Z"
+    },
+    {
+      "id": "unot_6838edea7224",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Emergency SH-20261222-DAE663 resolved",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_95ece2a3720d",
+      "isRead": false,
+      "createdAt": "2026-12-22T07:27:49.955Z"
+    },
+    {
+      "id": "unot_7b5438d1ac49",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Activated (Tier 1): SH-20261222-DAE663",
+      "body": "Primary contact home notified first. Escalate to Tier 2/3 if unacknowledged.",
+      "type": "sos",
+      "relatedId": "inc_95ece2a3720d",
+      "isRead": false,
+      "createdAt": "2026-12-22T07:27:43.781Z"
+    },
+    {
+      "id": "unot_08dc4afe13e4",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Emergency SH-20261222-134DA8 resolved",
+      "body": "Location tracking has stopped and your status update was logged for emergency contacts.",
+      "type": "sos",
+      "relatedId": "inc_d65e3703288a",
+      "isRead": false,
+      "createdAt": "2026-12-22T07:27:29.726Z"
+    },
+    {
+      "id": "unot_5a5ad5674281",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Escalated to Tier 3: SH-20261222-134DA8",
+      "body": "Escalated alert logged for: home.",
+      "type": "sos",
+      "relatedId": "inc_d65e3703288a",
+      "isRead": false,
+      "createdAt": "2026-12-22T06:58:51.559Z"
+    },
+    {
+      "id": "unot_00cae989f5b7",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Added emergency contact: home",
+      "body": "Verify the contact or send a test alert to confirm your emergency list.",
+      "type": "contact",
+      "relatedId": "cnt_74a326f3d361",
+      "isRead": false,
+      "createdAt": "2026-12-22T06:56:52.475Z"
+    },
+    {
+      "id": "unot_c3c25381f7d9",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Escalated to Tier 2: SH-20261222-134DA8",
+      "body": "No additional contacts configured—please call official helpline 112.",
+      "type": "sos",
+      "relatedId": "inc_d65e3703288a",
+      "isRead": false,
+      "createdAt": "2026-12-22T06:52:56.535Z"
+    },
+    {
+      "id": "unot_e81348fcecf3",
+      "userId": "usr_f01894f2f5e6",
+      "title": "SOS Activated (Tier 1): SH-20261222-134DA8",
+      "body": "Incident created. No emergency contacts were configured—please call 112 directly if you need help.",
+      "type": "sos",
+      "relatedId": "inc_d65e3703288a",
+      "isRead": false,
+      "createdAt": "2026-12-22T06:50:50.096Z"
+    },
+    {
+      "id": "unot_c947768b7514",
+      "userId": "usr_f01894f2f5e6",
+      "title": "Welcome to SafeHer",
+      "body": "Add at least one trusted emergency contact and verify browser GPS permission before relying on SOS.",
+      "type": "system",
+      "relatedId": null,
+      "isRead": false,
+      "createdAt": "2026-12-22T06:50:29.309Z"
+    },
+    {
+      "id": "unot_demo_1",
+      "userId": "usr_demo_ananya",
+      "title": "Emergency SH-DEMO-1001 resolved",
+      "body": "You marked yourself safe. Tracking stopped and contacts were notified.",
+      "type": "sos",
+      "relatedId": "inc_demo_resolved_1",
+      "isRead": false,
+      "createdAt": "2026-12-04T06:19:41.618Z"
+    },
+    {
+      "id": "unot_demo_2",
+      "userId": "usr_demo_ananya",
+      "title": "Community report published",
+      "body": "Your unsafe area report for Indiranagar 100ft Rd Late Bus Stop was verified.",
+      "type": "report",
+      "relatedId": "rep_demo_2",
+      "isRead": false,
+      "createdAt": "2026-12-14T06:44:41.618Z"
+    }
+  ],
+  "contactAcknowledgements": [
+    {
+      "id": "ack_demo_1",
+      "emergencyId": "inc_demo_resolved_1",
+      "contactId": "cnt_demo_mother",
+      "contactName": "Meera Rao",
+      "note": "Saw alert and called you immediately.",
+      "acknowledgedAt": "2026-12-04T06:02:41.618Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "fb_demo_1",
+      "userId": "usr_demo_ananya",
+      "name": "Ananya Rao",
+      "email": "ananya@safeher.local",
+      "subject": "Quick SOS workflow is clear",
+      "message": "The 5-second countdown before SOS gives good peace of mind against accidental taps.",
+      "category": "feedback",
+      "status": "new",
+      "adminReply": "",
+      "createdAt": "2026-12-17T06:44:41.618Z"
+    }
+  ],
+  "safetyGuidelines": [
+    {
+      "id": "guide_immediate",
+      "title": "Immediate Actions If You Feel Followed",
+      "category": "Personal Safety",
+      "summary": "Move toward populated, well-lit spaces and trigger an alert before entering isolated areas.",
+      "content": "Do not head directly home if you suspect someone is following you. Cross the street twice to confirm intent, enter an open store, pharmacy, metro station, or security booth, and keep your phone unlocked to call 112 or trigger SafeHer SOS.",
+      "emergencySteps": [
+        "Walk into the nearest well-lit public venue or staffed security desk.",
+        "Trigger SafeHer SOS or call India emergency helpline 112 directly.",
+        "Share live location with at least one trusted contact while staying near people.",
+        "Note clothing, direction, or vehicle registration only from a safe distance."
+      ],
+      "isPublished": true,
+      "updatedAt": "2026-12-10T06:44:41.618Z"
+    },
+    {
+      "id": "guide_transit",
+      "title": "Public Transit and Cab Safety Checklist",
+      "category": "Travel & Commute",
+      "summary": "Verify driver details, sit near exits or staffed compartments, and share your active journey plan.",
+      "content": "Before boarding a cab or auto, match the license plate with your booking app and verbally ask who the ride is for. Sit in the rear seat opposite the driver, keep door child-locks checked when possible, and log your expected arrival time in SafeHer Journey Monitoring.",
+      "emergencySteps": [
+        "Verify plate number and share trip details with a guardian before departure.",
+        "Track the route periodically on your map; speak up or ask to stop in a busy area if deviated.",
+        "Check in with SafeHer when you reach safely so contacts are notified."
+      ],
+      "isPublished": true,
+      "updatedAt": "2026-12-12T06:44:41.618Z"
+    },
+    {
+      "id": "guide_digital",
+      "title": "Location Privacy and Responsible Sharing",
+      "category": "Digital Privacy",
+      "summary": "Control who sees your coordinates and end active emergency sharing promptly once safe.",
+      "content": "Browser GPS sharing works only while SafeHer is open in a supported browser with permission granted. Share guardian links only with trusted contacts, avoid posting real-time itineraries publicly, and always press Mark Myself Safe to stop tracking when the situation concludes.",
+      "emergencySteps": [
+        "Review your Emergency Contacts list every month to keep phone numbers current.",
+        "Keep SOS countdown set to 3–5 seconds to prevent accidental alerts while staying fast.",
+        "Disable voice or shake triggers in Privacy Settings when not needed."
+      ],
+      "isPublished": true,
+      "updatedAt": "2026-12-14T06:44:41.618Z"
+    },
+    {
+      "id": "guide_helplines",
+      "title": "Official Emergency Helplines (India)",
+      "category": "Emergency Helplines",
+      "summary": "Quick reference numbers for police, ambulance, women helpline, and cyber safety.",
+      "content": "SafeHer does not replace official emergency dispatch. Always contact official authorities directly during urgent life-safety emergencies. National Emergency Response Support System (112) connects to police, fire, and ambulance services nationwide.",
+      "emergencySteps": [
+        "112 — National Emergency Helpline (Police, Fire, Ambulance).",
+        "181 — Women Helpline (24x7 Domestic & Distress Support).",
+        "1091 — Women Police Helpline (Direct Police Assistance).",
+        "108 / 102 — Emergency Ambulance Services.",
+        "1930 — National Cyber Crime Helpline."
+      ],
+      "isPublished": true,
+      "updatedAt": "2026-12-17T06:44:41.618Z"
+    }
+  ],
+  "adminAuditLogs": [
+    {
+      "id": "aud_demo_1",
+      "adminUserId": "usr_admin_safeher",
+      "adminEmail": "admin@safeher.local",
+      "action": "VERIFY_REPORT",
+      "targetType": "safety_report",
+      "targetId": "rep_demo_1",
+      "details": "Verified poor lighting report near KR Puram Metro Underpass Footpath.",
+      "createdAt": "2026-12-09T06:44:41.618Z"
+    }
+  ],
+  "evidenceVault": [],
+  "sessions": [
+    {
+      "token": "d7e301559af1d928f5504b4873cae4cd8cc3c521ea104badf604c745c4760d23",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T06:50:29.309Z",
+      "createdAt": "2026-12-22T06:50:29.268Z"
+    },
+    {
+      "token": "b247887929fca551964038cc6f92c9f08b95d5460d1dbc2e0ce5f24ef885af39",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T07:07:02.092Z",
+      "createdAt": "2026-12-22T07:07:02.092Z"
+    },
+    {
+      "token": "01e7550d6471a7a0a0a43efe4587127331588fc8632b6bc84061cc53b8fa8d8e",
+      "userId": "usr_demo_ananya",
+      "expiresAt": "2026-12-29T07:22:02.254Z",
+      "createdAt": "2026-12-22T07:22:02.252Z"
+    },
+    {
+      "token": "70d1038714db4296b4f34d958c8fd38ecf7e2e2892901ca3ce6a9752fa9e1584",
+      "userId": "usr_admin_safeher",
+      "expiresAt": "2026-12-29T07:22:02.300Z",
+      "createdAt": "2026-12-22T07:22:02.299Z"
+    },
+    {
+      "token": "0b44c1036b9ac7d2a5851d4f7f6def28f5c6f59e7ac3df227bf12677685d8b6b",
+      "userId": "usr_demo_ananya",
+      "expiresAt": "2026-12-29T07:22:02.348Z",
+      "createdAt": "2026-12-22T07:22:02.348Z"
+    },
+    {
+      "token": "d4f3b3eba2a5136b87e2c8f53c5f253ea89e6e3e6fc181fa59e840602e7a95c7",
+      "userId": "usr_demo_ananya",
+      "expiresAt": "2026-12-29T07:22:17.707Z",
+      "createdAt": "2026-12-22T07:22:17.707Z"
+    },
+    {
+      "token": "78aa5bd3dfc056272634119210920d6e6488e8a97d9134f3e50d672be98b082c",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T07:27:12.897Z",
+      "createdAt": "2026-12-22T07:27:12.896Z"
+    },
+    {
+      "token": "173e3ca2c07520554f5c0a2ffaeeb299b4e3575c02c3616acf2726dc7e5d0112",
+      "userId": "usr_demo_ananya",
+      "expiresAt": "2026-12-29T07:34:39.875Z",
+      "createdAt": "2026-12-22T07:34:39.875Z"
+    },
+    {
+      "token": "76c4d037ac37143617cdc607f226c2d217d7ab1e80416b2fca3e5301ebc4520e",
+      "userId": "usr_demo_ananya",
+      "expiresAt": "2026-12-29T07:34:53.851Z",
+      "createdAt": "2026-12-22T07:34:53.849Z"
+    },
+    {
+      "token": "64e6830bc30379d0d197ca67bda0931b4d4ebf6833ff202879fa1c1a2b5f8163",
+      "userId": "usr_94aabe711905",
+      "expiresAt": "2026-12-29T08:29:18.568Z",
+      "createdAt": "2026-12-22T08:29:18.536Z"
+    },
+    {
+      "token": "58bbc2957acf5203fc90e4fccc0a9320aec5d613db24e72dbab63b7006a24d97",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T09:04:47.905Z",
+      "createdAt": "2026-12-22T09:04:47.904Z"
+    },
+    {
+      "token": "5479c9797b7fc1ae107bd548470a665e4d614ca4f49d50c61283937bfeaed319",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T09:06:13.977Z",
+      "createdAt": "2026-12-22T09:06:13.977Z"
+    },
+    {
+      "token": "ec81b6f8d972981b5fd2d273152a8794289b532ce12682337232ede1cd7c62ee",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T09:11:12.918Z",
+      "createdAt": "2026-12-22T09:11:12.918Z"
+    },
+    {
+      "token": "b83dcd9f6dd06060278f170983f6b962ceafe32d570787777b864516cdaadeb2",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T09:27:52.801Z",
+      "createdAt": "2026-12-22T09:27:52.801Z"
+    },
+    {
+      "token": "52e67ad975e761487bf228aa0e5687f13ca94f7c7f1cf85188bab4f9f7622dc5",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-29T09:42:07.169Z",
+      "createdAt": "2026-12-22T09:42:07.168Z"
+    },
+    {
+      "token": "7f7197d5288fa75f1d119fb5b5fcd18ef7484e42f31818447e86846913928065",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-30T12:59:45.879Z",
+      "createdAt": "2026-12-23T12:59:45.879Z"
+    },
+    {
+      "token": "554ccecef19da51d70ee8a3f276fb04eea9cfb3ff2e18ef02ecae3ccb5b83790",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-30T13:26:43.743Z",
+      "createdAt": "2026-12-23T13:26:43.742Z"
+    },
+    {
+      "token": "077d809def41ebe6bb9faefa1da97e3a1c02c7309230d1a99ffa223afa33a4b6",
+      "userId": "usr_f01894f2f5e6",
+      "expiresAt": "2026-12-30T13:34:26.421Z",
+      "createdAt": "2026-12-23T13:34:26.421Z"
+    }
+  ],
+  "passwordResets": [],
+  "systemSettings": {
+    "maxContactsPerUser": 5,
+    "defaultCountdownSec": 5,
+    "defaultGracePeriodMin": 15,
+    "defaultLocationIntervalSec": 15,
+    "emergencyHelplineNumber": "112",
+    "womenHelplineNumber": "181",
+    "emailMode": "demo_console",
+    "smsMode": "fallback_sms_uri",
+    "pushMode": "disabled",
+    "allowCommunityMap": true,
+    "updatedAt": "2026-11-22T06:44:41.618Z"
+  }
+}

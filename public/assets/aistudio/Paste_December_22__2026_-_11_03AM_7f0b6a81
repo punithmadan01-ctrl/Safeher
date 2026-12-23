@@ -1,0 +1,1286 @@
+# MASTER DEVELOPMENT PROMPT
+# SAFEHER – AI-POWERED WOMEN SAFETY AND EMERGENCY SOS MANAGEMENT SYSTEM
+
+Act as a senior full-stack software developer, Python Django developer, UI/UX designer, database architect, cybersecurity engineer and software tester.
+
+I want you to develop a COMPLETE, PROFESSIONAL, FULLY FUNCTIONAL, DATABASE-CONNECTED web application named:
+
+**SAFEHER – AI-POWERED WOMEN SAFETY AND EMERGENCY SOS MANAGEMENT SYSTEM**
+
+This is a BCA 6th Semester Major Project. The application must be suitable for a real academic project demonstration and should have a professional appearance, practical functionality, proper database integration and clean source code.
+
+Do not create only a frontend design or static prototype. Build the actual working full-stack application.
+
+==================================================
+1. PROJECT OVERVIEW
+==================================================
+
+Project Name: SafeHer
+
+Project Type: Full-Stack Web Application
+
+Project Domain: Women's Safety, Emergency Management, GPS Tracking and Artificial Intelligence.
+
+Main Purpose:
+
+The application aims to improve women's safety by providing a quick emergency SOS system, real-time location sharing, trusted emergency contacts, journey monitoring, safety reporting, nearby emergency facilities and an AI-powered safety assistance module.
+
+The application should allow a registered user to activate an emergency SOS alert whenever she feels unsafe.
+
+When SOS is activated:
+- Generate a unique emergency incident.
+- Capture the user's current GPS coordinates when permission is available.
+- Generate a clickable map location.
+- Notify registered emergency contacts through configured notification services.
+- Start an emergency tracking session.
+- Display the emergency status.
+- Allow the user to mark herself safe and end the emergency.
+- Store the incident in the database for authorised review.
+
+The system must be designed with user privacy, security, reliability and responsible emergency handling in mind.
+
+==================================================
+2. TECHNOLOGY STACK
+==================================================
+
+Use the following technologies:
+
+FRONTEND:
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
+- Bootstrap Icons or Font Awesome
+- Chart.js
+
+BACKEND:
+- Python 3
+- Django
+- Django REST Framework where API endpoints are useful
+
+DATABASE:
+- MySQL
+- Django ORM
+- Proper primary keys and foreign keys
+
+MAP AND LOCATION:
+- Leaflet.js
+- OpenStreetMap
+- Browser Geolocation API
+
+AI:
+- Python
+- Scikit-learn
+- Pandas
+- NumPy
+- Joblib
+
+NOTIFICATIONS:
+- Django email backend
+- Firebase Cloud Messaging as an optional push-notification integration
+- Optional SMS provider integration using a configurable service
+
+DEVELOPMENT ENVIRONMENT:
+- Visual Studio Code
+- Python virtual environment
+- MySQL
+- Django development server
+
+Do not use paid APIs as mandatory dependencies. The application must have a working demonstration mode using free or local resources.
+
+==================================================
+3. USER ROLES
+==================================================
+
+Create three main roles.
+
+A. WOMEN / NORMAL USER
+
+The user can:
+- Register and log in.
+- Manage her profile.
+- Add emergency contacts.
+- Edit or delete contacts.
+- Activate SOS.
+- Share current location.
+- View emergency history.
+- Start journey monitoring.
+- Report unsafe areas.
+- View nearby police stations and hospitals.
+- Use the AI safety assistant.
+- View safety notifications.
+- Update privacy settings.
+- End an emergency session.
+
+B. EMERGENCY CONTACT / GUARDIAN
+
+The emergency contact can:
+- Receive emergency notifications.
+- Open the shared map location.
+- View the emergency incident details through an authorised secure link.
+- View available live location updates during an active session.
+- Acknowledge an alert.
+- Contact the user.
+- Receive an emergency-ended notification.
+
+Emergency contacts must not have unrestricted access to the user's account, personal information or location history.
+
+C. ADMINISTRATOR
+
+The admin can:
+- Securely log in.
+- View dashboard statistics.
+- Manage user accounts.
+- View emergency incident records.
+- View reported unsafe locations.
+- Manage incident statuses.
+- Review user feedback.
+- Manage safety information.
+- View analytics and reports.
+- Manage application settings.
+- View notification delivery status.
+- Suspend fraudulent or abusive accounts following an appropriate review process.
+
+Admin must not have unrestricted access to private live tracking without a legitimate authorised purpose.
+
+==================================================
+4. COMPLETE APPLICATION PAGES
+==================================================
+
+Create all the following pages with consistent navigation and a professional interface.
+
+PUBLIC PAGES:
+
+1. Landing Page
+2. About SafeHer
+3. Features
+4. How It Works
+5. Safety Guidelines
+6. Contact Us
+7. Login
+8. Registration
+9. Forgot Password
+10. Privacy Policy
+11. Terms and Conditions
+
+USER PAGES:
+
+1. User Dashboard
+2. My Profile
+3. Emergency Contacts
+4. SOS Emergency Page
+5. Live Location Tracking
+6. Journey Monitoring
+7. Journey History
+8. Emergency History
+9. Incident Reporting
+10. Community Safety Map
+11. Nearby Emergency Services
+12. AI Safety Assistant
+13. Safety Guidelines
+14. Notifications
+15. Feedback
+16. Settings
+17. Logout
+
+ADMIN PAGES:
+
+1. Admin Login
+2. Admin Dashboard
+3. User Management
+4. Emergency Alert Management
+5. Incident Management
+6. Unsafe Location Management
+7. Safety Reports
+8. Notification Management
+9. Feedback Management
+10. Analytics and Reports
+11. System Settings
+12. Admin Profile
+13. Logout
+
+Every page must have working navigation, appropriate validation and real database integration wherever applicable.
+
+==================================================
+5. FRONTEND AND UI/UX DESIGN
+==================================================
+
+Design a modern, attractive, professional and responsive interface.
+
+Design style:
+- Modern safety application.
+- Clean and minimal layout.
+- Professional typography.
+- Consistent spacing.
+- Rounded cards.
+- Subtle shadows.
+- Smooth transitions.
+- Proper icons.
+- Attractive dashboard.
+- Responsive sidebar.
+- Mobile-friendly navigation.
+
+Suggested colour palette:
+- Primary: Deep Purple (#6C3CE9)
+- Secondary: Dark Navy (#17152B)
+- Accent: Pink (#EC4899)
+- Emergency: Red (#E53935)
+- Success: Green (#16A34A)
+- Background: Light Lavender (#F7F5FC)
+- Cards: White
+
+Create a professional SafeHer logo using CSS or an appropriate icon.
+
+LANDING PAGE:
+
+Include:
+- Professional navigation bar.
+- SafeHer logo.
+- Hero section.
+- Main heading: "Your Safety. Your Power. Our Priority."
+- Supporting description.
+- Get Started button.
+- Emergency SOS feature preview.
+- Feature cards.
+- How It Works section.
+- Safety awareness section.
+- Footer with navigation and contact details.
+
+LOGIN PAGE:
+
+Include:
+- Email or username.
+- Password.
+- Show/hide password.
+- Remember me.
+- Forgot password.
+- Login button.
+- Registration link.
+- Proper error messages.
+- Secure authentication.
+
+REGISTRATION PAGE:
+
+Fields:
+- Full name.
+- Email address.
+- Mobile number.
+- Date of birth (optional).
+- Password.
+- Confirm password.
+- City.
+- State.
+- Emergency contact consent.
+- Terms acceptance.
+
+Validate all fields and prevent duplicate email registration.
+
+USER DASHBOARD:
+
+Create an attractive dashboard with:
+
+- Welcome message.
+- User profile summary.
+- Large emergency SOS button.
+- GPS permission status.
+- Location service status.
+- Emergency contact count.
+- Recent emergency activity.
+- Journey monitoring status.
+- Safety tips.
+- Nearby emergency facilities.
+- Notification summary.
+- Quick-access feature cards.
+
+The SOS button must be visually prominent and easy to access.
+
+ADMIN DASHBOARD:
+
+Include:
+- Total registered users.
+- Total SOS alerts.
+- Active emergencies.
+- Resolved emergencies.
+- Total incident reports.
+- Reported unsafe locations.
+- Notification success and failure statistics.
+- Recent emergency activity.
+- Monthly SOS chart.
+- Incident category chart.
+- User registration chart.
+
+Use real database values. Never display fabricated statistics as actual data.
+
+==================================================
+6. USER AUTHENTICATION AND PROFILE MODULE
+==================================================
+
+Implement:
+
+- User registration.
+- User login.
+- User logout.
+- Password hashing using Django's authentication system.
+- Password reset.
+- Session management.
+- Role-based access control.
+- Profile editing.
+- Profile photo upload.
+- Phone number validation.
+- Email validation.
+- Duplicate account prevention.
+
+Security requirements:
+- Never store plain-text passwords.
+- Protect private pages from unauthorised access.
+- Use CSRF protection.
+- Validate all submitted data on the server.
+- Prevent users from accessing other users' records.
+- Apply secure session configuration.
+
+==================================================
+7. EMERGENCY CONTACT MANAGEMENT MODULE
+==================================================
+
+Users must be able to add trusted emergency contacts.
+
+Contact fields:
+- Contact ID.
+- User ID.
+- Contact name.
+- Mobile number.
+- Email address (optional).
+- Relationship.
+- Priority.
+- Verification status.
+- Created date.
+
+Features:
+- Add contact.
+- Edit contact.
+- Delete contact.
+- View all contacts.
+- Set primary contact.
+- Verify contact where verification service is configured.
+- Send a test notification with the user's explicit action.
+
+Validation:
+- Require a valid contact name.
+- Validate phone number.
+- Prevent duplicate contacts for the same user.
+- Limit the number of contacts using configurable settings.
+
+Display contacts in a clean card or table format.
+
+==================================================
+8. MAIN SOS EMERGENCY MODULE
+==================================================
+
+This is the MOST IMPORTANT MODULE.
+
+Create a dedicated SOS emergency page with a very large red SOS button.
+
+Before activating SOS:
+- Check location permission.
+- Check GPS availability.
+- Check whether emergency contacts exist.
+- Display missing setup requirements.
+- Do not block emergency activation just because GPS is unavailable.
+
+SOS ACTIVATION WORKFLOW:
+
+STEP 1:
+User presses the SOS button.
+
+STEP 2:
+Show a short configurable cancellation countdown, such as five seconds, to reduce accidental alerts. Provide a clear immediate emergency activation option where appropriate.
+
+STEP 3:
+Create an emergency incident in the database with a unique incident ID.
+
+STEP 4:
+Capture available location coordinates.
+
+STEP 5:
+Generate a map link using the coordinates.
+
+STEP 6:
+Send an emergency notification to all configured and verified emergency contacts using the available notification services.
+
+STEP 7:
+Record each notification attempt and its delivery status.
+
+STEP 8:
+Display an active emergency screen.
+
+STEP 9:
+Allow the user to:
+- View current location.
+- View emergency status.
+- Update location.
+- Call an emergency contact.
+- Access the official emergency number 112 in India.
+- Mark herself safe.
+- End the SOS session.
+
+STEP 10:
+When the user ends the emergency, update the incident status and notify contacts that the emergency has ended.
+
+SOS MESSAGE FORMAT:
+
+"EMERGENCY ALERT!
+
+I may be in danger and need assistance.
+
+Name: [User Name]
+Location: [Latitude and Longitude]
+Map: [Google Maps or OpenStreetMap link]
+Time: [Date and Time]
+Incident ID: [Unique ID]
+
+Please try to contact me and provide assistance.
+
+This is an automated emergency notification from SafeHer."
+
+IMPORTANT:
+- Do not claim that a message was delivered when only an attempt was made.
+- Show accurate states such as Pending, Sent, Failed and Confirmed where supported.
+- Do not claim direct police dispatch unless a genuine authorised integration exists.
+- Provide a clear way to contact 112.
+- Do not automatically call emergency services without an explicit user action and a valid integration.
+
+==================================================
+9. GPS AND LIVE LOCATION TRACKING MODULE
+==================================================
+
+Use the browser Geolocation API and Leaflet.js.
+
+Features:
+
+1. Get current GPS coordinates.
+2. Display latitude.
+3. Display longitude.
+4. Display location accuracy.
+5. Display the user on a map.
+6. Update location during an active emergency.
+7. Share location with authorised emergency contacts.
+8. Generate a map URL.
+9. Display last updated time.
+10. Stop tracking when the user ends the emergency.
+
+Implement configurable location update intervals.
+
+Location database fields:
+- Location ID.
+- User ID.
+- Emergency ID.
+- Latitude.
+- Longitude.
+- Accuracy.
+- Timestamp.
+- Tracking status.
+
+Important:
+- Request location permission properly.
+- Handle denied permission.
+- Handle GPS unavailable.
+- Handle timeout.
+- Never show a fake location as a real GPS location.
+- Do not collect background location without the required platform permissions.
+- For a browser implementation, explain the limitations of background tracking and use the application only within supported browser conditions.
+
+==================================================
+10. SMART JOURNEY MONITORING MODULE
+==================================================
+
+Allow users to plan a journey.
+
+Journey form:
+- Starting location.
+- Destination.
+- Journey date.
+- Expected departure time.
+- Expected arrival time.
+- Selected emergency contacts.
+- Optional journey description.
+
+Journey workflow:
+
+1. User enters the journey details.
+2. System saves the journey.
+3. User starts journey monitoring.
+4. User can share available location updates.
+5. Application displays journey status.
+6. Application reminds the user to confirm safe arrival.
+7. User presses "I HAVE REACHED SAFELY".
+8. Journey status becomes Completed.
+9. If the user fails to check in, show a reminder.
+10. If the user still does not respond, notify selected contacts after the configured grace period.
+
+Do not automatically assume that a missed check-in means an emergency. Clearly label it as an unconfirmed journey and provide a configurable escalation process.
+
+Journey statuses:
+- Planned.
+- Active.
+- Check-in Due.
+- Unconfirmed.
+- Completed.
+- Cancelled.
+
+==================================================
+11. SHAKE AND VOICE EMERGENCY ACTIVATION
+==================================================
+
+A. SHAKE DETECTION:
+
+Implement optional mobile shake detection.
+
+Requirements:
+- Use device motion APIs where supported.
+- Ask for permission where required.
+- Detect strong repeated movements.
+- Use a configurable threshold.
+- Avoid accidental activation.
+- Display a countdown before SOS activation.
+- Allow the user to disable this feature.
+
+If the browser or device does not support the required motion API, display an appropriate message.
+
+B. VOICE ACTIVATION:
+
+Implement an optional voice-based SOS trigger.
+
+Use the Web Speech API where supported.
+
+Example recognised emergency commands:
+- Help me.
+- I need help.
+- Emergency.
+- Bachao.
+- Madad.
+
+Requirements:
+- User must explicitly enable voice activation.
+- Clearly indicate when microphone listening is active.
+- Provide a manual SOS alternative.
+- Do not secretly record conversations.
+- Do not upload continuous audio.
+- Do not treat speech recognition as guaranteed emergency detection.
+- Display browser compatibility information.
+
+==================================================
+12. AI SAFETY ASSISTANT MODULE
+==================================================
+
+Create an AI Safety Assistant.
+
+Purpose:
+Provide general safety guidance and help users understand available emergency features.
+
+Functions:
+
+1. Answer general personal safety questions.
+2. Explain how to activate SOS.
+3. Explain how to share GPS location.
+4. Provide journey safety suggestions.
+5. Explain emergency contact setup.
+6. Provide emergency preparedness tips.
+7. Explain how to contact emergency services.
+8. Direct users to the relevant application page.
+
+Example questions:
+- What should I do if someone is following me?
+- How do I activate SOS?
+- How can I share my location?
+- What should I do while travelling alone?
+- How can I add an emergency contact?
+
+AI implementation:
+
+Build a practical rule-based safety assistant first.
+
+Use predefined, reviewed safety guidance and intent classification.
+
+Optionally use a machine-learning text classification model.
+
+Requirements:
+- Display an emergency disclaimer.
+- Never claim to contact police or rescue services.
+- Never delay an emergency action to answer a chatbot question.
+- Show the SOS shortcut prominently.
+- Do not provide dangerous or unverified advice.
+- If a user indicates immediate danger, prioritise showing the SOS and official emergency contact options.
+
+==================================================
+13. UNSAFE AREA REPORTING MODULE
+==================================================
+
+Allow registered users to report potentially unsafe locations.
+
+Report form:
+- Incident category.
+- Location.
+- Description.
+- Date and time.
+- Optional supporting evidence.
+- Consent confirmation.
+
+Categories:
+- Harassment.
+- Stalking.
+- Poor lighting.
+- Suspicious activity.
+- Unsafe public transport area.
+- Isolated location.
+- Other safety concern.
+
+Features:
+- Submit report.
+- View own reports.
+- Edit or withdraw a report where permitted.
+- View report status.
+- Admin review.
+- Report moderation.
+- Duplicate report detection.
+- Privacy-conscious location display.
+
+Report statuses:
+- Submitted.
+- Under Review.
+- Verified.
+- Rejected.
+- Resolved.
+
+Do not publish personal information, exact victim identities or unverified accusations publicly.
+
+==================================================
+14. COMMUNITY SAFETY MAP
+==================================================
+
+Create an interactive map using Leaflet and OpenStreetMap.
+
+Features:
+- Display approved community safety reports.
+- Show incident categories.
+- Show approximate report locations.
+- Filter by category.
+- Filter by date.
+- Show report details.
+- Display safety information.
+
+Use the following principles:
+- Community reports must not be represented as verified crime statistics.
+- Display report dates.
+- Avoid exposing private user information.
+- Use aggregated or approximate locations where necessary.
+- Do not label an area safe simply because there are no reports.
+- Explain that community reports may be incomplete.
+
+==================================================
+15. NEARBY EMERGENCY SERVICES
+==================================================
+
+Provide an emergency services page.
+
+Categories:
+- Police stations.
+- Hospitals.
+- Emergency medical facilities.
+- Other publicly available emergency assistance locations.
+
+Use OpenStreetMap data or a properly configured free map data service where possible.
+
+Features:
+- Display current user location with permission.
+- Search nearby facilities.
+- Show location on map.
+- Display available name and address.
+- Provide navigation link.
+- Provide distance when reliable coordinates are available.
+
+If map data is unavailable, display a clear error and provide the official emergency contact option.
+
+==================================================
+16. EMERGENCY HISTORY MODULE
+==================================================
+
+Users can view their own emergency history.
+
+Display:
+- Incident ID.
+- Date.
+- Time.
+- Location.
+- Emergency type.
+- Activation method.
+- Incident status.
+- Notification status.
+- End time.
+
+Filters:
+- Date range.
+- Status.
+- Incident type.
+
+Allow users to view their incident details.
+
+Do not expose one user's history to another user.
+
+==================================================
+17. NOTIFICATION MANAGEMENT MODULE
+==================================================
+
+Implement notifications for:
+
+- SOS activation.
+- Location sharing started.
+- Journey started.
+- Journey check-in reminder.
+- Missed journey check-in.
+- Emergency resolved.
+- Contact acknowledgement.
+- New safety information.
+
+Notification channels:
+- In-app notifications.
+- Email.
+- Optional push notifications.
+- Optional SMS provider integration.
+
+Maintain a notification log with:
+- Notification ID.
+- User ID.
+- Emergency ID.
+- Recipient.
+- Channel.
+- Message type.
+- Created time.
+- Delivery status.
+- Provider response where appropriate.
+
+Implement error handling and controlled retries.
+
+Do not expose sensitive information unnecessarily in notification previews.
+
+==================================================
+18. ADMIN MANAGEMENT MODULE
+==================================================
+
+Create a professional admin dashboard.
+
+USER MANAGEMENT:
+- View users.
+- Search users.
+- Filter users.
+- View profile information required for administration.
+- Activate or suspend accounts.
+- View account registration dates.
+
+SOS MANAGEMENT:
+- View emergency incidents.
+- View incident ID.
+- View emergency status.
+- View available location information when authorised.
+- View notification logs.
+- Update administrative review status.
+- View incident history.
+
+REPORT MANAGEMENT:
+- View submitted reports.
+- Review report descriptions.
+- Approve appropriate reports.
+- Reject invalid or abusive reports.
+- Mark reviewed reports as resolved.
+
+ANALYTICS:
+- Total users.
+- Total SOS incidents.
+- Active emergencies.
+- Resolved incidents.
+- Monthly incident trends.
+- Report categories.
+- Notification statistics.
+- User registration trends.
+
+REPORT EXPORT:
+- CSV export.
+- PDF export if implemented.
+- Date filtering.
+- Summary statistics.
+
+All admin actions must be permission-protected and logged.
+
+==================================================
+19. DATABASE DESIGN
+==================================================
+
+Create a properly normalised relational MySQL database.
+
+Use Django models and migrations.
+
+Required models/tables:
+
+1. User
+2. UserProfile
+3. EmergencyContact
+4. EmergencyIncident
+5. LocationLog
+6. Journey
+7. JourneyContact
+8. SafetyReport
+9. NotificationLog
+10. UserNotification
+11. ContactAcknowledgement
+12. Feedback
+13. SafetyGuideline
+14. AdminAuditLog
+15. UserPrivacySetting
+
+For each model define:
+- Primary key.
+- Foreign keys.
+- Field types.
+- Required fields.
+- Nullability.
+- Default values.
+- Created timestamp.
+- Updated timestamp where applicable.
+- Appropriate indexes.
+- Unique constraints where needed.
+
+Use Django's built-in User model or a properly designed custom user model.
+
+Do not create duplicate user authentication tables unnecessarily.
+
+Implement database migrations and include instructions to create the database.
+
+==================================================
+20. SECURITY AND PRIVACY REQUIREMENTS
+==================================================
+
+Security is extremely important because the application deals with sensitive location and emergency information.
+
+Implement:
+
+- Secure password hashing.
+- CSRF protection.
+- SQL injection protection using Django ORM.
+- Input validation.
+- Output escaping.
+- Role-based access control.
+- Authentication-protected pages.
+- Secure session handling.
+- File upload validation.
+- Restricted access to uploaded evidence.
+- Rate limiting for SOS and login abuse.
+- Audit logging.
+- Secure configuration through environment variables.
+- HTTPS requirement for production.
+- Minimal collection of personal data.
+- Explicit consent for location sharing.
+- Clear location-sharing status.
+- Automatic tracking termination.
+- Configurable data retention.
+- Secure access to emergency links.
+
+Do not expose passwords, secret keys, API credentials or database passwords in source code.
+
+Never implement secret tracking, hidden microphone recording or covert surveillance.
+
+==================================================
+21. ERROR HANDLING AND RELIABILITY
+==================================================
+
+Handle these situations properly:
+
+- GPS permission denied.
+- GPS unavailable.
+- Internet disconnected.
+- Database connection failure.
+- Email service unavailable.
+- SMS service failure.
+- Invalid login.
+- Invalid registration details.
+- Duplicate emergency contacts.
+- Invalid map coordinates.
+- Unsupported browser APIs.
+- Failed notification delivery.
+- Expired sessions.
+- Invalid file uploads.
+
+Show clear user-friendly messages.
+
+Never show fake success messages.
+
+If an emergency notification fails, display the failure and provide a usable fallback such as opening the user's messaging application with a prepared message when supported.
+
+==================================================
+22. RESPONSIVE DESIGN
+==================================================
+
+The complete application must support:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android mobile browsers.
+- iPhone browsers.
+
+Requirements:
+- Responsive sidebar.
+- Mobile navigation.
+- Proper card layouts.
+- Readable typography.
+- Touch-friendly SOS button.
+- No horizontal overflow.
+- Accessible buttons.
+- Keyboard navigation.
+- Appropriate colour contrast.
+
+The emergency interface must be simple and usable under stress.
+
+==================================================
+23. PROJECT FOLDER STRUCTURE
+==================================================
+
+Use a clean Django project structure similar to:
+
+safeher/
+    manage.py
+    requirements.txt
+    .env.example
+
+    config/
+        settings.py
+        urls.py
+        wsgi.py
+        asgi.py
+
+    accounts/
+        models.py
+        views.py
+        forms.py
+        urls.py
+        tests.py
+
+    emergency/
+        models.py
+        views.py
+        services.py
+        urls.py
+        tests.py
+
+    tracking/
+        models.py
+        views.py
+        services.py
+        urls.py
+
+    journeys/
+        models.py
+        views.py
+        urls.py
+
+    safety/
+        models.py
+        views.py
+        ai_service.py
+        urls.py
+
+    notifications/
+        models.py
+        services.py
+        urls.py
+
+    dashboard/
+        views.py
+        urls.py
+
+    templates/
+        base.html
+        public/
+        accounts/
+        user/
+        admin_panel/
+        emergency/
+        journeys/
+        safety/
+
+    static/
+        css/
+        js/
+        images/
+
+    media/
+        profile_photos/
+        private_evidence/
+
+    docs/
+        database_design.md
+        installation.md
+        testing.md
+
+You may adjust the architecture where technically necessary, but maintain modular and understandable code.
+
+==================================================
+24. TESTING REQUIREMENTS
+==================================================
+
+Write and execute tests for:
+
+AUTHENTICATION:
+- Successful registration.
+- Duplicate email prevention.
+- Valid login.
+- Invalid login.
+- Logout.
+- Password reset.
+
+CONTACTS:
+- Add contact.
+- Update contact.
+- Delete contact.
+- Prevent unauthorised contact access.
+
+SOS:
+- Activate SOS.
+- Create incident record.
+- Generate location link.
+- Handle unavailable GPS.
+- Prevent duplicate accidental activation.
+- End emergency.
+- Update incident status.
+
+JOURNEY:
+- Create journey.
+- Start journey.
+- Complete journey.
+- Handle missed check-in.
+
+REPORTS:
+- Submit report.
+- Review report.
+- Prevent unauthorised report modification.
+
+ADMIN:
+- Protect admin pages.
+- Verify role permissions.
+- Prevent normal users from accessing administrative data.
+
+SECURITY:
+- CSRF protection.
+- Authentication checks.
+- Invalid input.
+- Unauthorised data access.
+
+Provide test instructions and expected results.
+
+==================================================
+25. PROJECT DOCUMENTATION
+==================================================
+
+Generate documentation containing:
+
+1. Project Abstract.
+2. Introduction.
+3. Existing System.
+4. Proposed System.
+5. Problem Statement.
+6. Objectives.
+7. Scope.
+8. Hardware Requirements.
+9. Software Requirements.
+10. Functional Requirements.
+11. Non-Functional Requirements.
+12. System Architecture.
+13. Data Flow Diagram.
+14. Use Case Diagram.
+15. ER Diagram.
+16. Database Description.
+17. Module Description.
+18. Implementation Details.
+19. Testing.
+20. Results.
+21. Advantages.
+22. Limitations.
+23. Future Enhancements.
+24. Conclusion.
+
+The documentation must accurately describe the features actually implemented. Do not claim that an unimplemented feature works.
+
+==================================================
+26. HARDWARE AND SOFTWARE REQUIREMENTS
+==================================================
+
+Provide recommended minimum development requirements.
+
+Hardware:
+- Computer or laptop.
+- 8 GB RAM minimum recommended.
+- 16 GB RAM preferred.
+- At least 10 GB free storage.
+- Internet connection.
+- GPS-enabled smartphone for testing location functionality.
+
+Software:
+- Windows 10/11 or Linux.
+- Python 3.
+- Visual Studio Code.
+- MySQL.
+- Modern web browser.
+- Django.
+- Required Python packages.
+- Optional Android device for mobile browser testing.
+
+==================================================
+27. IMPORTANT DEVELOPMENT RULES
+==================================================
+
+Follow these instructions strictly:
+
+1. Generate actual working source code, not pseudocode.
+2. Do not leave important modules with only placeholder buttons.
+3. Do not use fake database records as real application data.
+4. Connect all implemented forms to the backend.
+5. Connect the backend to MySQL.
+6. Use proper Django models.
+7. Use migrations.
+8. Create reusable templates.
+9. Use clean, understandable code.
+10. Use meaningful variable names.
+11. Include error handling.
+12. Implement server-side validation.
+13. Keep secrets in environment variables.
+14. Do not hardcode credentials.
+15. Make the UI responsive.
+16. Ensure navigation links work.
+17. Test important workflows.
+18. Explain where each file belongs.
+19. Provide complete code for every file.
+20. Avoid unnecessary complexity.
+
+If a third-party API requires credentials, provide setup instructions and a fallback demonstration mode. Do not invent credentials or pretend an integration works without configuration.
+
+==================================================
+28. REQUIRED FINAL DELIVERABLES
+==================================================
+
+I expect the following:
+
+1. Complete Django project source code.
+2. All HTML templates.
+3. All CSS files.
+4. All JavaScript files.
+5. Python backend files.
+6. MySQL database models.
+7. Database migrations.
+8. Working authentication.
+9. Working SOS workflow.
+10. GPS location module.
+11. Emergency contact module.
+12. Journey monitoring.
+13. Safety reporting.
+14. AI safety assistant.
+15. Admin dashboard.
+16. Charts and reports.
+17. Test cases.
+18. requirements.txt.
+19. .env.example.
+20. README.md.
+21. Installation guide.
+22. Database setup guide.
+23. Project documentation.
+24. Screenshots or instructions for capturing screenshots.
+25. Demo account setup instructions.
+
+==================================================
+29. DEVELOPMENT EXECUTION PLAN
+==================================================
+
+Do not attempt to generate the entire project as one incomplete response.
+
+Develop it in the following phases:
+
+PHASE 1:
+Project setup, virtual environment, Django configuration, MySQL connection and folder structure.
+
+PHASE 2:
+Database models, migrations, authentication and role management.
+
+PHASE 3:
+Landing page, login, registration, profile and responsive base design.
+
+PHASE 4:
+User dashboard and emergency contact management.
+
+PHASE 5:
+SOS emergency workflow and incident database.
+
+PHASE 6:
+GPS location display, map integration and location sharing.
+
+PHASE 7:
+Journey monitoring and check-in system.
+
+PHASE 8:
+Safety reports and community safety map.
+
+PHASE 9:
+AI safety assistant and optional machine-learning functionality.
+
+PHASE 10:
+Notifications and admin dashboard.
+
+PHASE 11:
+Testing, debugging, security checks and UI improvements.
+
+PHASE 12:
+Documentation, final setup and project demonstration.
+
+At the end of every phase:
+- List files created.
+- Provide complete source code.
+- Explain what was implemented.
+- Explain how to run it.
+- Provide testing steps.
+- Fix errors before moving forward.
+- Maintain compatibility with previously created files.
+
+==================================================
+30. FINAL QUALITY EXPECTATIONS
+==================================================
+
+The final application should look like a professional safety technology product, not a basic college mini-project.
+
+It must have:
+
+- A polished homepage.
+- Professional dashboard.
+- Working authentication.
+- Functional emergency contacts.
+- Real SOS incident creation.
+- Real GPS integration when permission is granted.
+- Functional map display.
+- Proper database connectivity.
+- Emergency notification integration with truthful delivery status.
+- Journey tracking.
+- Safety reporting.
+- Admin management.
+- AI safety assistance.
+- Responsive mobile-friendly interface.
+- Security and privacy protection.
+- Complete documentation.
+
+MOST IMPORTANT:
+
+Start by analysing the full requirements and proposing the complete architecture.
+
+Then provide PHASE 1 with all required files and exact commands.
+
+Do not skip files or provide incomplete code.
+
+Wait for me to confirm that a phase is working before proceeding to the next phase.
+
+If you identify a technical limitation, explain it and provide the best practical alternative.
+
+Build this project as a complete, maintainable and demonstrable BCA major project.

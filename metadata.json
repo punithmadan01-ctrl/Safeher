@@ -1,0 +1,6 @@
+{
+  "name": "SafeHer",
+  "description": "AI-powered women safety, emergency SOS alert, live GPS tracking, journey monitoring, and community safety reporting platform.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
