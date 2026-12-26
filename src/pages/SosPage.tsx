@@ -25,6 +25,7 @@ import {
   buildEmergencySmsText,
   buildMailtoHref,
   buildSmsHref,
+  buildWhatsAppHref,
   buildTelHref,
   formatDateTime,
   getBrowserPosition,
@@ -855,6 +856,7 @@ export function SosPage() {
                         guardianUrl,
                       });
                       const smsHref = buildSmsHref(c.phone, smsBody);
+                      const waHref = buildWhatsAppHref(c.phone, smsBody);
                       return (
                       <div key={c.id} className="py-3 space-y-2">
                         <div className="flex items-center justify-between gap-2">
@@ -883,6 +885,16 @@ export function SosPage() {
                             <span className="px-2.5 py-1.5 rounded-md bg-red-50 text-red-700 text-xs">
                               Invalid phone
                             </span>
+                          )}
+                          {waHref && (
+                            <a
+                              href={waHref}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="px-2.5 py-1.5 rounded-md bg-[#25D366] text-white text-xs font-medium inline-flex items-center gap-1"
+                            >
+                              <MessageSquare size={12} /> WhatsApp
+                            </a>
                           )}
                           {smsHref && (
                             <a

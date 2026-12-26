@@ -44,6 +44,12 @@ export function buildSmsHref(phone: string, body: string): string {
   return `sms:${normalized}${sep}body=${encodeURIComponent(body)}`;
 }
 
+export function buildWhatsAppHref(phone: string, body: string): string {
+  const normalized = normalizePhoneForUri(phone).replace(/^\+/, '');
+  if (!normalized) return '';
+  return `https://wa.me/${normalized}?text=${encodeURIComponent(body)}`;
+}
+
 export function isMobileDevice(): boolean {
   if (typeof navigator === 'undefined') return false;
   return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
