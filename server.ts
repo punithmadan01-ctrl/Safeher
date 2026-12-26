@@ -927,11 +927,11 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
     timestamp: now,
   });
 
-  // Sort contacts by priority for multi-level escalation (Tier 1 = Primary / Priority 1 first)
+  // Sort contacts by priority and notify EVERY registered emergency contact immediately on SOS
   const contacts = db.emergencyContacts
     .filter((c) => c.userId === user.id)
     .sort((a, b) => (a.isPrimary ? -1 : b.isPrimary ? 1 : a.priority - b.priority));
-  const tier1Contacts = contacts.length > 0 ? [contacts[0]] : [];
+  const tier1Contacts = contacts;
 
   const incident: EmergencyIncident = {
     id: incidentId,
@@ -952,7 +952,7 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
     escalationHistory: [
       {
         tier: 1,
-        label: 'Tier 1 — Primary Emergency Contact',
+        label: 'Tier 1 — All Emergency Contacts',
         recipients: tier1Contacts.map((c) => c.name),
         triggeredAt: now,
       },
@@ -1022,9 +1022,9 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
   createInAppNotification(
     db,
     user.id,
-    `SOS Activated (Tier 1): ${incidentCode}`,
+    `SOS Activated: ${incidentCode}`,
     tier1Contacts.length > 0
-      ? `Primary contact ${tier1Contacts[0].name} notified first. Escalate to Tier 2/3 if unacknowledged.`
+      ? `Emergency alert triggered for ${tier1Contacts.length} contact(s): ${tier1Contacts.map((c) => c.name).join(', ')}.`
       : 'Incident created. No emergency contacts were configured—please call 112 directly if you need help.',
     'sos',
     incidentId,

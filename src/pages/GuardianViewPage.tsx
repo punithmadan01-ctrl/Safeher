@@ -41,7 +41,7 @@ export function GuardianViewPage({ token }: { token: string }) {
 
   useEffect(() => {
     void load();
-    const id = window.setInterval(() => void load(), 15000);
+    const id = window.setInterval(() => void load(), 8000);
     return () => window.clearInterval(id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [token]);
@@ -104,9 +104,20 @@ export function GuardianViewPage({ token }: { token: string }) {
                   </a>
                 )}
               </div>
-              <p className="text-xs text-white/80 mt-4">
-                Started {formatDateTime(data.startedAt)}
-                {data.endedAt ? ` · Ended ${formatDateTime(data.endedAt)}` : ' · Auto-refreshing every 15s'}
+              <p className="text-xs text-white/80 mt-4 flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  Started {formatDateTime(data.startedAt)}
+                  {data.endedAt ? ` · Ended ${formatDateTime(data.endedAt)}` : ' · Auto-refreshing every 8s'}
+                </span>
+                {data.status === 'active' && (
+                  <button
+                    type="button"
+                    onClick={() => void load()}
+                    className="px-2.5 py-1 rounded bg-white/20 hover:bg-white/30 text-white text-xs font-semibold cursor-pointer"
+                  >
+                    Refresh Location
+                  </button>
+                )}
               </p>
             </div>
 
