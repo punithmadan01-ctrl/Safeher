@@ -8,6 +8,7 @@ import { z } from 'zod';
 import { runSafetyAssistant } from './server/ai.ts';
 import { fetchNearbyEmergencyServices, geocodeLocation, reverseGeocodeLocation } from './server/nearby.ts';
 import { isSmsGatewayConfigured, sendSms } from './server/sms.ts';
+import { isTelegramConfigured, sendTelegramAlert } from './server/telegram.ts';
 import {
   approximateCoord,
   buildSosMessage,
@@ -1019,6 +1020,24 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
     });
   }
 
+  if (isTelegramConfigured()) {
+    const tgResult = await sendTelegramAlert(smsBody);
+    db.notificationLogs.unshift({
+      id: generateId('nlog'),
+      userId: user.id,
+      emergencyId: incidentId,
+      journeyId: null,
+      recipientName: 'Telegram Emergency Alert',
+      recipientTarget: process.env.TELEGRAM_CHAT_ID || 'telegram',
+      channel: 'in_app',
+      messageType: 'sos_escalation_tier_1',
+      status: tgResult.status,
+      providerResponse: tgResult.providerResponse,
+      retryCount: 0,
+      createdAt: now,
+    });
+  }
+
   createInAppNotification(
     db,
     user.id,
@@ -1285,6 +1304,23 @@ app.post('/api/sos/:id/resolve', requireAuth, async (req: AuthedRequest, res) =>
       messageType: resolution === 'cancelled' ? 'sos_cancelled' : 'sos_resolved',
       status: result.status,
       providerResponse: result.providerResponse,
+      retryCount: 0,
+      createdAt: now,
+    });
+  }
+  if (isTelegramConfigured()) {
+    const tgResult = await sendTelegramAlert(smsBody);
+    db.notificationLogs.unshift({
+      id: generateId('nlog'),
+      userId: req.user!.id,
+      emergencyId: incident.id,
+      journeyId: null,
+      recipientName: 'Telegram Emergency Alert',
+      recipientTarget: process.env.TELEGRAM_CHAT_ID || 'telegram',
+      channel: 'in_app',
+      messageType: resolution === 'cancelled' ? 'sos_cancelled' : 'sos_resolved',
+      status: tgResult.status,
+      providerResponse: tgResult.providerResponse,
       retryCount: 0,
       createdAt: now,
     });
