@@ -24,3 +24,5 @@ services:
         sync: false
       - key: DISCORD_WEBHOOK_URL
         sync: false
+      - key: TWILIO_WHATSAPP_FROM
+        sync: false

@@ -7,7 +7,7 @@ import { createServer as createViteServer } from 'vite';
 import { z } from 'zod';
 import { runSafetyAssistant } from './server/ai.ts';
 import { fetchNearbyEmergencyServices, geocodeLocation, reverseGeocodeLocation } from './server/nearby.ts';
-import { isSmsGatewayConfigured, sendSms } from './server/sms.ts';
+import { isSmsGatewayConfigured, isWhatsAppGatewayConfigured, sendSms, sendWhatsApp } from './server/sms.ts';
 import { isTelegramConfigured, sendTelegramAlert } from './server/telegram.ts';
 import { isDiscordConfigured, sendDiscordAlert } from './server/discord.ts';
 import {
@@ -1040,6 +1040,31 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
     });
   }
 
+  if (isWhatsAppGatewayConfigured()) {
+    const waResults = await Promise.all(
+      tier1Contacts.map(async (contact) => ({
+        contact,
+        result: await sendWhatsApp(contact.phone, smsBody),
+      })),
+    );
+    for (const { contact, result } of waResults) {
+      db.notificationLogs.unshift({
+        id: generateId('nlog'),
+        userId: user.id,
+        emergencyId: incidentId,
+        journeyId: null,
+        recipientName: `${contact.name} (WhatsApp)`,
+        recipientTarget: contact.phone,
+        channel: 'sms',
+        messageType: 'sos_escalation_tier_1',
+        status: result.status,
+        providerResponse: result.providerResponse,
+        retryCount: 0,
+        createdAt: now,
+      });
+    }
+  }
+
   const userPrivacy = db.userPrivacySettings.find((p) => p.userId === user.id);
   const userDiscordWebhook = userPrivacy?.discordWebhookUrl?.trim() || undefined;
   if (isDiscordConfigured(userDiscordWebhook)) {
@@ -1347,6 +1372,31 @@ app.post('/api/sos/:id/resolve', requireAuth, async (req: AuthedRequest, res) =>
       createdAt: now,
     });
   }
+  if (isWhatsAppGatewayConfigured()) {
+    const waResults = await Promise.all(
+      contacts.map(async (contact) => ({
+        contact,
+        result: await sendWhatsApp(contact.phone, smsBody),
+      })),
+    );
+    for (const { contact, result } of waResults) {
+      db.notificationLogs.unshift({
+        id: generateId('nlog'),
+        userId: req.user!.id,
+        emergencyId: incident.id,
+        journeyId: null,
+        recipientName: `${contact.name} (WhatsApp)`,
+        recipientTarget: contact.phone,
+        channel: 'sms',
+        messageType: resolution === 'cancelled' ? 'sos_cancelled' : 'sos_resolved',
+        status: result.status,
+        providerResponse: result.providerResponse,
+        retryCount: 0,
+        createdAt: now,
+      });
+    }
+  }
+
   const resolvePrivacy = db.userPrivacySettings.find((p) => p.userId === req.user!.id);
   const resolveDiscordWebhook = resolvePrivacy?.discordWebhookUrl?.trim() || undefined;
   if (isDiscordConfigured(resolveDiscordWebhook)) {

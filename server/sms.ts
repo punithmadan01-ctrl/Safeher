@@ -96,3 +96,72 @@ export async function sendSms(to: string, body: string): Promise<SmsSendResult> 
     };
   }
 }
+
+export function isWhatsAppGatewayConfigured(): boolean {
+  const from = process.env.TWILIO_WHATSAPP_FROM?.trim() || '';
+  return getTwilioConfig() !== null && from.length > 0;
+}
+
+export async function sendWhatsApp(to: string, body: string): Promise<SmsSendResult> {
+  const recipient = normalizePhoneNumber(to);
+  if (!/^\+?\d{10,15}$/.test(recipient)) {
+    return {
+      configured: isWhatsAppGatewayConfigured(),
+      status: 'failed',
+      providerResponse: `Invalid WhatsApp recipient number: "${to}".`,
+      sid: null,
+    };
+  }
+  const config = getTwilioConfig();
+  const rawFrom = process.env.TWILIO_WHATSAPP_FROM?.trim() || '';
+  if (!config || !rawFrom) {
+    return {
+      configured: false,
+      status: 'not_configured',
+      providerResponse: 'Twilio WhatsApp not configured (set TWILIO_WHATSAPP_FROM in env).',
+      sid: null,
+    };
+  }
+  const waFrom = rawFrom.startsWith('whatsapp:') ? rawFrom : `whatsapp:${rawFrom}`;
+  const waTo = recipient.startsWith('whatsapp:') ? recipient : `whatsapp:${recipient}`;
+  const endpoint = `https://api.twilio.com/2010-04-01/Accounts/${encodeURIComponent(config.accountSid)}/Messages.json`;
+  const authHeader = Buffer.from(`${config.accountSid}:${config.authToken}`).toString('base64');
+  const form = new URLSearchParams({
+    To: waTo,
+    From: waFrom,
+    Body: body,
+  });
+
+  try {
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        Authorization: `Basic ${authHeader}`,
+        'Content-Type': 'application/x-www-form-urlencoded',
+      },
+      body: form.toString(),
+    });
+    const data = (await res.json().catch(() => ({}))) as { sid?: string; message?: string };
+    if (!res.ok) {
+      return {
+        configured: true,
+        status: 'failed',
+        providerResponse: `Twilio WhatsApp failed (${res.status}): ${data.message || 'Check sandbox join code and number.'}`,
+      };
+    }
+    return {
+      configured: true,
+      status: 'sent',
+      providerResponse: `WhatsApp sent via Twilio to ${recipient}${data.sid ? ` (SID: ${data.sid})` : ''}.`,
+      sid: data.sid || null,
+    };
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : 'Network error';
+    return {
+      configured: true,
+      status: 'failed',
+      providerResponse: `Twilio WhatsApp error: ${msg}.`,
+      sid: null,
+    };
+  }
+}
