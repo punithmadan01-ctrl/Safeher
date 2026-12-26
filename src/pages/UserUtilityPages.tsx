@@ -636,6 +636,16 @@ export function SettingsPage() {
               className="mt-1.5 w-full rounded-lg border border-[#D8D3E8] px-3 py-2 text-sm font-mono"
             />
           </label>
+          <label className="block text-sm sm:col-span-2">
+            <span className="font-medium text-[#17152B]">Personal Discord Webhook URL (Optional — Free Instant Family Alerts)</span>
+            <input
+              type="url"
+              placeholder="https://discord.com/api/webhooks/..."
+              value={form.discordWebhookUrl || ''}
+              onChange={(e) => setForm({ ...form, discordWebhookUrl: e.target.value })}
+              className="mt-1.5 w-full rounded-lg border border-[#D8D3E8] px-3 py-2 text-sm font-mono"
+            />
+          </label>
         </div>
 
         <div className="space-y-3 pt-2 border-t border-[#F0EDF8] text-sm">

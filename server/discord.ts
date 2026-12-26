@@ -4,18 +4,20 @@ export interface DiscordSendResult {
   providerResponse: string;
 }
 
-function getDiscordWebhookUrl(): string | null {
+function getDiscordWebhookUrl(customWebhookUrl?: string): string | null {
+  const custom = (customWebhookUrl || '').trim();
+  if (custom.startsWith('https://')) return custom;
   const url = process.env.DISCORD_WEBHOOK_URL?.trim() || '';
   if (!url || !url.startsWith('https://')) return null;
   return url;
 }
 
-export function isDiscordConfigured(): boolean {
-  return getDiscordWebhookUrl() !== null;
+export function isDiscordConfigured(customWebhookUrl?: string): boolean {
+  return getDiscordWebhookUrl(customWebhookUrl) !== null;
 }
 
-export async function sendDiscordAlert(content: string): Promise<DiscordSendResult> {
-  const webhookUrl = getDiscordWebhookUrl();
+export async function sendDiscordAlert(content: string, customWebhookUrl?: string): Promise<DiscordSendResult> {
+  const webhookUrl = getDiscordWebhookUrl(customWebhookUrl);
   if (!webhookUrl) {
     return {
       configured: false,

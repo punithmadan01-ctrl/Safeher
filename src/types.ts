@@ -35,6 +35,7 @@ export interface UserPrivacySetting {
   sosCountdownSec: number;
   shakeDetectionEnabled: boolean;
   shakeThreshold: number;
+  discordWebhookUrl?: string;
   voiceActivationEnabled: boolean;
   dataRetentionDays: number;
   emailAlertsEnabled: boolean;

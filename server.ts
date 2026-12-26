@@ -638,6 +638,7 @@ app.put('/api/user/privacy', requireAuth, (req: AuthedRequest, res) => {
     discreetTripleTapEnabled: z.boolean().optional(),
     discreetCancelPin: z.string().regex(/^\d{4}$/, 'PIN must be 4 digits').or(z.literal('')).optional(),
     escalationWindowSec: z.number().int().min(10).max(300).optional(),
+    discordWebhookUrl: z.string().trim().max(300).optional(),
   });
   const parsed = schema.safeParse(req.body);
   if (!parsed.success) {
@@ -1039,14 +1040,16 @@ app.post('/api/sos/activate', requireAuth, rateLimit('sos', 8, 60000), async (re
     });
   }
 
-  if (isDiscordConfigured()) {
-    const dcResult = await sendDiscordAlert(smsBody);
+  const userPrivacy = db.userPrivacySettings.find((p) => p.userId === user.id);
+  const userDiscordWebhook = userPrivacy?.discordWebhookUrl?.trim() || undefined;
+  if (isDiscordConfigured(userDiscordWebhook)) {
+    const dcResult = await sendDiscordAlert(smsBody, userDiscordWebhook);
     db.notificationLogs.unshift({
       id: generateId('nlog'),
       userId: user.id,
       emergencyId: incidentId,
       journeyId: null,
-      recipientName: 'Discord Emergency Alert',
+      recipientName: userDiscordWebhook ? 'Personal Discord Alert' : 'Discord Emergency Alert',
       recipientTarget: 'discord-webhook',
       channel: 'in_app',
       messageType: 'sos_escalation_tier_1',
@@ -1344,14 +1347,16 @@ app.post('/api/sos/:id/resolve', requireAuth, async (req: AuthedRequest, res) =>
       createdAt: now,
     });
   }
-  if (isDiscordConfigured()) {
-    const dcResult = await sendDiscordAlert(smsBody);
+  const resolvePrivacy = db.userPrivacySettings.find((p) => p.userId === req.user!.id);
+  const resolveDiscordWebhook = resolvePrivacy?.discordWebhookUrl?.trim() || undefined;
+  if (isDiscordConfigured(resolveDiscordWebhook)) {
+    const dcResult = await sendDiscordAlert(smsBody, resolveDiscordWebhook);
     db.notificationLogs.unshift({
       id: generateId('nlog'),
       userId: req.user!.id,
       emergencyId: incident.id,
       journeyId: null,
-      recipientName: 'Discord Emergency Alert',
+      recipientName: resolveDiscordWebhook ? 'Personal Discord Alert' : 'Discord Emergency Alert',
       recipientTarget: 'discord-webhook',
       channel: 'in_app',
       messageType: resolution === 'cancelled' ? 'sos_cancelled' : 'sos_resolved',
